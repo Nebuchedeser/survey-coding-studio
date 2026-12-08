@@ -1,0 +1,519 @@
+{
+  "started_utc": "2026-12-01T10:40:41.815851+00:00",
+  "partial": false,
+  "backend": "llama.cpp",
+  "model": "survey-coder",
+  "runtime": "Compiled ARM64 production app and pinned llama.cpp service",
+  "model_sha256": "2bada8a7450677000f678be90653b85d364de7db25eb5ea54136ada5f3933730",
+  "client_platform": {
+    "system": "Linux",
+    "machine": "aarch64"
+  },
+  "question": "Thinking about your most recent use of a fictional public service centre, what one thing should we improve?",
+  "first_fixture_row": 1,
+  "warmup_ids": [
+    "0001",
+    "0002"
+  ],
+  "fixture_sha256": {
+    "responses": "5a98bf596209463e7eb6aef2969f65bef9761c4a739cdff62531f59e9350406b",
+    "codebook": "9dd6d574a67669be0180a3ced83ad5dc4e4d7e87185c5491f2c1ad47e292013d",
+    "gold": "d78201e581fea942f20a6720572241552a757929c8d57f627d1483c82ab9ef11"
+  },
+  "wall_seconds": 54.85,
+  "reference_codes": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "10"
+  ],
+  "metrics": {
+    "total": 10,
+    "attempted": 10,
+    "valid": 9,
+    "correct": 7,
+    "accuracy": 0.7,
+    "valid_accuracy": 0.7777777777777778,
+    "macro_f1": 0.53,
+    "labels": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10",
+      "Invalid",
+      "Unattempted"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "per_code": [
+      {
+        "code": "01",
+        "support": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "code": "02",
+        "support": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "code": "03",
+        "support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "code": "04",
+        "support": 2,
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1": 0.8
+      },
+      {
+        "code": "05",
+        "support": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "code": "06",
+        "support": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "code": "07",
+        "support": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "code": "08",
+        "support": 2,
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5
+      },
+      {
+        "code": "09",
+        "support": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "code": "10",
+        "support": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    ]
+  },
+  "code_only_correct": 7,
+  "timing": {
+    "first_content": {
+      "samples": 10,
+      "median_ms": 1156.05,
+      "p95_ms": 1550.46
+    },
+    "end_to_end": {
+      "samples": 10,
+      "median_ms": 5323.54,
+      "p95_ms": 7840.68
+    }
+  },
+  "rows": [
+    {
+      "id": "E001",
+      "reference_code": "07",
+      "prediction": {
+        "code": "07",
+        "evidence": "Put a covered bin near the door.",
+        "rationale": "The suggestion for a covered bin near the door relates to the general comfort and amenities of the facility."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"07\",\n  \"evidence\": \"Put a covered bin near the door.\",\n  \"rationale\": \"The suggestion for a covered bin near the door relates to the general comfort and amenities of the facility.\"\n}",
+      "raw_code": "07",
+      "first_content_ms": 1053.01,
+      "elapsed_ms": 4725.01,
+      "server": {
+        "prompt_tokens_processed": 29,
+        "prompt_elapsed_ms": 1035.9,
+        "output_tokens": 51,
+        "decode_elapsed_ms": 3670.95,
+        "generation_tokens_per_second": 13.62
+      }
+    },
+    {
+      "id": "E002",
+      "reference_code": "02",
+      "prediction": {
+        "code": "02",
+        "evidence": "I'd just like the agent to stop rolling his eyes when people ask him to repeat himself.",
+        "rationale": "The response indicates a problem with the staff's attitude and behavior towards customers."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"02\",\n  \"evidence\": \"I'd just like the agent to stop rolling his eyes when people ask him to repeat himself.\",\n  \"rationale\": \"The response indicates a problem with the staff's attitude and behavior towards customers.\"\n}",
+      "raw_code": "02",
+      "first_content_ms": 1186.97,
+      "elapsed_ms": 5579.68,
+      "server": {
+        "prompt_tokens_processed": 32,
+        "prompt_elapsed_ms": 1170.16,
+        "output_tokens": 57,
+        "decode_elapsed_ms": 4391.56,
+        "generation_tokens_per_second": 12.75
+      }
+    },
+    {
+      "id": "E003",
+      "reference_code": "06",
+      "prediction": {
+        "code": "06",
+        "evidence": "Please make a low unobstructed counter available.",
+        "rationale": "The response requests a change to the physical setup to improve visibility, which falls under general comfort and amenities."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"06\",\n  \"evidence\": \"Please make a low unobstructed counter available.\",\n  \"rationale\": \"The response requests a change to the physical setup to improve visibility, which falls under general comfort and amenities.\"\n}",
+      "raw_code": "06",
+      "first_content_ms": 1274.73,
+      "elapsed_ms": 5788.25,
+      "server": {
+        "prompt_tokens_processed": 34,
+        "prompt_elapsed_ms": 1254.51,
+        "output_tokens": 55,
+        "decode_elapsed_ms": 4511.92,
+        "generation_tokens_per_second": 11.97
+      }
+    },
+    {
+      "id": "E004",
+      "reference_code": "04",
+      "prediction": {
+        "code": "04",
+        "evidence": "Every time I choose my town, the map resets to the capital.",
+        "rationale": "The response highlights a technical issue with the website's navigation, specifically the map function."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"04\",\n  \"evidence\": \"Every time I choose my town, the map resets to the capital.\",\n  \"rationale\": \"The response highlights a technical issue with the website's navigation, specifically the map function.\"\n}",
+      "raw_code": "04",
+      "first_content_ms": 1125.12,
+      "elapsed_ms": 5157.21,
+      "server": {
+        "prompt_tokens_processed": 28,
+        "prompt_elapsed_ms": 1100.45,
+        "output_tokens": 54,
+        "decode_elapsed_ms": 4030.65,
+        "generation_tokens_per_second": 13.15
+      }
+    },
+    {
+      "id": "E005",
+      "reference_code": "08",
+      "prediction": {
+        "code": "04",
+        "evidence": "The card machine always asks about converting currency.",
+        "rationale": "The response highlights a technical issue with the website or online process, specifically the card machine's behavior."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"04\",\n  \"evidence\": \"The card machine always asks about converting currency.\",\n  \"rationale\": \"The response highlights a technical issue with the website or online process, specifically the card machine's behavior.\"\n}",
+      "raw_code": "04",
+      "first_content_ms": 1228.74,
+      "elapsed_ms": 4875.48,
+      "server": {
+        "prompt_tokens_processed": 33,
+        "prompt_elapsed_ms": 1209.52,
+        "output_tokens": 52,
+        "decode_elapsed_ms": 3646.15,
+        "generation_tokens_per_second": 13.99
+      }
+    },
+    {
+      "id": "E006",
+      "reference_code": "04",
+      "prediction": {
+        "code": "04",
+        "evidence": "The form needs to handle retries without duplicating things.",
+        "rationale": "The response highlights an issue with the website's form handling, specifically about duplicates when retrying submissions."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"04\",\n  \"evidence\": \"The form needs to handle retries without duplicating things.\",\n  \"rationale\": \"The response highlights an issue with the website's form handling, specifically about duplicates when retrying submissions.\"\n}",
+      "raw_code": "04",
+      "first_content_ms": 1550.46,
+      "elapsed_ms": 7840.68,
+      "server": {
+        "prompt_tokens_processed": 37,
+        "prompt_elapsed_ms": 1532.85,
+        "output_tokens": 54,
+        "decode_elapsed_ms": 6291.83,
+        "generation_tokens_per_second": 8.42
+      }
+    },
+    {
+      "id": "E007",
+      "reference_code": "05",
+      "prediction": {
+        "code": "05",
+        "evidence": "I got there right at noon to find every window shuts for lunch.",
+        "rationale": "The response highlights the need for staggered lunch breaks to ensure at least one window remains open for service."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"05\",\n  \"evidence\": \"I got there right at noon to find every window shuts for lunch.\",\n  \"rationale\": \"The response highlights the need for staggered lunch breaks to ensure at least one window remains open for service.\"\n}",
+      "raw_code": "05",
+      "first_content_ms": 1110.77,
+      "elapsed_ms": 5462.54,
+      "server": {
+        "prompt_tokens_processed": 28,
+        "prompt_elapsed_ms": 1090.0,
+        "output_tokens": 58,
+        "decode_elapsed_ms": 4350.41,
+        "generation_tokens_per_second": 13.1
+      }
+    },
+    {
+      "id": "E008",
+      "reference_code": "01",
+      "prediction": null,
+      "status": "invalid",
+      "error": "Evidence must be an exact quote of at most 200 characters.",
+      "raw": "{\n  \"code\": \"05\",\n  \"evidence\": \"the trouble is getting more than a handful of people through the counter before lunch\",\n  \"rationale\": \"The response indicates issues with the number of people served before lunch, which relates to the availability and handling of appointment slots.\"\n}",
+      "raw_code": "05",
+      "first_content_ms": 1085.92,
+      "elapsed_ms": 5244.51,
+      "server": {
+        "prompt_tokens_processed": 28,
+        "prompt_elapsed_ms": 1069.05,
+        "output_tokens": 63,
+        "decode_elapsed_ms": 4157.91,
+        "generation_tokens_per_second": 14.91
+      }
+    },
+    {
+      "id": "E009",
+      "reference_code": "09",
+      "prediction": {
+        "code": "08",
+        "evidence": "Please give me a way to prove they were received.",
+        "rationale": "The response requests a method to confirm that the originals were received, which relates to the clarity and availability of receipts or acknowledgements."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"08\",\n  \"evidence\": \"Please give me a way to prove they were received.\",\n  \"rationale\": \"The response requests a method to confirm that the originals were received, which relates to the clarity and availability of receipts or acknowledgements.\"\n}",
+      "raw_code": "08",
+      "first_content_ms": 1200.65,
+      "elapsed_ms": 5402.57,
+      "server": {
+        "prompt_tokens_processed": 32,
+        "prompt_elapsed_ms": 1187.75,
+        "output_tokens": 60,
+        "decode_elapsed_ms": 4202.14,
+        "generation_tokens_per_second": 14.04
+      }
+    },
+    {
+      "id": "E010",
+      "reference_code": "08",
+      "prediction": {
+        "code": "08",
+        "evidence": "I object to being charged twice because the clerk had to print the receipt again.",
+        "rationale": "The response highlights a payment issue, specifically a fee for a reprint of a receipt."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"08\",\n  \"evidence\": \"I object to being charged twice because the clerk had to print the receipt again.\",\n  \"rationale\": \"The response highlights a payment issue, specifically a fee for a reprint of a receipt.\"\n}",
+      "raw_code": "08",
+      "first_content_ms": 920.13,
+      "elapsed_ms": 4773.09,
+      "server": {
+        "prompt_tokens_processed": 28,
+        "prompt_elapsed_ms": 911.63,
+        "output_tokens": 56,
+        "decode_elapsed_ms": 3852.66,
+        "generation_tokens_per_second": 14.28
+      }
+    }
+  ],
+  "ram_sample_count": 20,
+  "memory_highest_sample_gib": 5.768000000156462,
+  "generation_tokens_per_second_median": 13.385,
+  "tested_model_path": "/models/Qwen2.5-7B-Instruct-Q4_K_M.gguf",
+  "server_command": [
+    "--model",
+    "/models/Qwen2.5-7B-Instruct-Q4_K_M.gguf",
+    "--alias",
+    "survey-coder",
+    "--reasoning",
+    "off",
+    "--host",
+    "0.0.0.0",
+    "--port",
+    "8080",
+    "--ctx-size",
+    "4096",
+    "--parallel",
+    "1",
+    "--threads",
+    "4",
+    "--threads-batch",
+    "4"
+  ]
+}

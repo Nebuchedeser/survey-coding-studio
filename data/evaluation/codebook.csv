@@ -1,0 +1,11 @@
+code,label,description
+01,Queues and appointment availability,"Time waiting for a turn, queue handling, or getting an appointment slot. Use 05 for days or hours the centre is open."
+02,Staff interaction,"Courtesy, patience, attentiveness, or respectful treatment by staff. Use 03 when the main issue is the information staff provided."
+03,Information and instructions,"Clarity, accuracy, or consistency of instructions, requirements, and general guidance. Use 09 for updates on a specific submitted case."
+04,Website and online process,"Website navigation, digital forms, sign-in, uploads, or technical errors in the online service. Use 03 when the main problem is the instructions themselves."
+05,Opening hours,"Days or hours during which the centre offers service, including closures. Use 01 for waiting and availability of appointment slots."
+06,Physical accessibility,"Access to the building or on-site service for people with mobility, sensory, or other access needs. Use 07 for general comfort and amenities."
+07,Facilities and comfort,"General seating, cleanliness, toilets, lighting, temperature, or waiting-area amenities. Use 06 when the request addresses a specific access need."
+08,Fees and payment,"Charges, available payment methods, receipts, or transparency about costs. Use 04 for a general online problem with no payment issue."
+09,Case updates and follow-up,"Acknowledgements, progress updates, decisions, and follow-up after a specific request has been submitted. Use 01 for waiting to be seen."
+10,No codable improvement,"No improvement requested, praise alone, insufficient detail, or unrelated content. Use a specific code when a clear actionable theme is present."

@@ -1,0 +1,45 @@
+FROM python:3.12-slim@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b AS base
+
+# Change the refresh date for a release to invalidate cached OS upgrades.
+ARG OS_REFRESH=2026-12-01
+RUN apt-get update \
+    && apt-get upgrade -y \
+    && rm -rf /var/lib/apt/lists/*
+
+FROM base AS dependencies
+WORKDIR /app
+ENV VIRTUAL_ENV=/opt/venv
+ENV PATH="/opt/venv/bin:$PATH"
+RUN python -m venv /opt/build-tools \
+    && /opt/build-tools/bin/pip install --no-cache-dir --only-binary=:all: uv==0.13.7 pip-audit==2.10.1 \
+    && python -m venv "$VIRTUAL_ENV"
+
+COPY development/requirements.txt ./requirements.txt
+RUN /opt/build-tools/bin/pip-audit --require-hashes --disable-pip -r requirements.txt \
+    && /opt/build-tools/bin/uv pip sync --require-hashes --only-binary=:all: requirements.txt \
+    && /opt/build-tools/bin/uv pip check
+
+FROM dependencies AS compiler
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends build-essential \
+    && rm -rf /var/lib/apt/lists/*
+RUN python -m pip install --no-cache-dir "nuitka==2.8.10"
+COPY app.py survey_studio.py ./
+RUN python -m nuitka --module --output-dir=/compiled app.py \
+    && python -m nuitka --module --output-dir=/compiled survey_studio.py
+
+FROM base AS runtime
+RUN useradd --create-home --uid 1000 appuser
+WORKDIR /app
+ENV VIRTUAL_ENV=/opt/venv \
+    HOME=/home/appuser \
+    XDG_CACHE_HOME=/tmp/.cache \
+    PYTHONDONTWRITEBYTECODE=1
+ENV PATH="/opt/venv/bin:$PATH"
+COPY --from=dependencies /opt/venv/ /opt/venv/
+COPY --from=compiler /compiled/*.so ./
+COPY production/launcher.py ./
+COPY data/ ./data/
+USER appuser
+EXPOSE 8501
+CMD ["python", "-m", "streamlit", "run", "launcher.py", "--server.address=0.0.0.0", "--server.port=8501", "--server.headless=true", "--server.fileWatcherType=none", "--browser.gatherUsageStats=false", "--server.maxUploadSize=5", "--client.showErrorDetails=none"]

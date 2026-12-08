@@ -1,0 +1,26 @@
+FROM python:3.12-slim@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b
+
+RUN apt-get update \
+    && apt-get upgrade -y \
+    && rm -rf /var/lib/apt/lists/*
+
+WORKDIR /app
+ENV VIRTUAL_ENV=/opt/venv
+ENV PATH="/opt/venv/bin:$PATH"
+RUN python -m venv /opt/build-tools \
+    && /opt/build-tools/bin/pip install --no-cache-dir --only-binary=:all: uv==0.13.7 pip-audit==2.10.1 \
+    && python -m venv "$VIRTUAL_ENV"
+
+COPY development/requirements.txt ./requirements.txt
+RUN /opt/build-tools/bin/pip-audit --require-hashes --disable-pip -r requirements.txt \
+    && /opt/build-tools/bin/uv pip sync --require-hashes --only-binary=:all: requirements.txt \
+    && /opt/build-tools/bin/uv pip check
+
+RUN useradd --create-home --uid 1000 appuser
+ENV HOME=/home/appuser \
+    XDG_CACHE_HOME=/home/appuser/.cache \
+    PYTHONDONTWRITEBYTECODE=1
+
+USER appuser
+EXPOSE 8501
+CMD ["python", "-m", "streamlit", "run", "app.py", "--server.address=0.0.0.0", "--server.headless=true", "--browser.gatherUsageStats=false"]

@@ -1,0 +1,2386 @@
+{
+  "started_utc": "2026-12-01T09:42:02.723598+00:00",
+  "partial": false,
+  "backend": "llama.cpp",
+  "model": "survey-coder",
+  "runtime": "Docker Desktop ARM64 CPU, 4096 context, one slot, four threads, reasoning off",
+  "model_sha256": "2bada8a7450677000f678be90653b85d364de7db25eb5ea54136ada5f3933730",
+  "client_platform": {
+    "system": "Darwin",
+    "machine": "arm64"
+  },
+  "question": "Thinking about your most recent use of a fictional public service centre, what one thing should we improve?",
+  "first_fixture_row": 1,
+  "warmup_ids": [
+    "0001",
+    "0002"
+  ],
+  "fixture_sha256": {
+    "responses": "5a98bf596209463e7eb6aef2969f65bef9761c4a739cdff62531f59e9350406b",
+    "codebook": "9dd6d574a67669be0180a3ced83ad5dc4e4d7e87185c5491f2c1ad47e292013d",
+    "gold": "d78201e581fea942f20a6720572241552a757929c8d57f627d1483c82ab9ef11"
+  },
+  "wall_seconds": 1238.63,
+  "reference_codes": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "10"
+  ],
+  "metrics": {
+    "total": 100,
+    "attempted": 100,
+    "valid": 97,
+    "correct": 89,
+    "accuracy": 0.89,
+    "valid_accuracy": 0.9175257731958762,
+    "macro_f1": 0.904074316225346,
+    "labels": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10",
+      "Invalid",
+      "Unattempted"
+    ],
+    "matrix": [
+      [
+        8,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        8,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        9,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        9,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        9,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        8,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        9,
+        0,
+        0
+      ]
+    ],
+    "per_code": [
+      {
+        "code": "01",
+        "support": 10,
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1": 0.888888888888889
+      },
+      {
+        "code": "02",
+        "support": 10,
+        "precision": 0.9,
+        "recall": 0.9,
+        "f1": 0.9
+      },
+      {
+        "code": "03",
+        "support": 10,
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1": 0.888888888888889
+      },
+      {
+        "code": "04",
+        "support": 10,
+        "precision": 0.7692307692307693,
+        "recall": 1.0,
+        "f1": 0.8695652173913044
+      },
+      {
+        "code": "05",
+        "support": 10,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "code": "06",
+        "support": 10,
+        "precision": 0.8181818181818182,
+        "recall": 0.9,
+        "f1": 0.8571428571428572
+      },
+      {
+        "code": "07",
+        "support": 10,
+        "precision": 0.9,
+        "recall": 0.9,
+        "f1": 0.9
+      },
+      {
+        "code": "08",
+        "support": 10,
+        "precision": 0.9,
+        "recall": 0.9,
+        "f1": 0.9
+      },
+      {
+        "code": "09",
+        "support": 10,
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1": 0.888888888888889
+      },
+      {
+        "code": "10",
+        "support": 10,
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1": 0.9473684210526316
+      }
+    ]
+  },
+  "code_only_correct": 91,
+  "timing": {
+    "first_content": {
+      "samples": 100,
+      "median_ms": 1272.01,
+      "p95_ms": 2353.8
+    },
+    "end_to_end": {
+      "samples": 100,
+      "median_ms": 7656.53,
+      "p95_ms": 25362.33
+    }
+  },
+  "rows": [
+    {
+      "id": "E001",
+      "reference_code": "07",
+      "prediction": {
+        "code": "07",
+        "evidence": "Put a covered bin near the door.",
+        "rationale": "The suggestion for a covered bin near the door relates to the general comfort and amenities of the facility."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"07\",\n  \"evidence\": \"Put a covered bin near the door.\",\n  \"rationale\": \"The suggestion for a covered bin near the door relates to the general comfort and amenities of the facility.\"\n}",
+      "raw_code": "07",
+      "first_content_ms": 1347.7,
+      "elapsed_ms": 19562.89,
+      "server": {
+        "prompt_tokens_processed": 29,
+        "prompt_elapsed_ms": 1323.77,
+        "output_tokens": 51,
+        "decode_elapsed_ms": 18186.48,
+        "generation_tokens_per_second": 2.75
+      }
+    },
+    {
+      "id": "E002",
+      "reference_code": "02",
+      "prediction": {
+        "code": "02",
+        "evidence": "I'd just like the agent to stop rolling his eyes when people ask him to repeat himself.",
+        "rationale": "The response indicates a problem with the staff's attitude and behavior towards customers."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"02\",\n  \"evidence\": \"I'd just like the agent to stop rolling his eyes when people ask him to repeat himself.\",\n  \"rationale\": \"The response indicates a problem with the staff's attitude and behavior towards customers.\"\n}",
+      "raw_code": "02",
+      "first_content_ms": 1417.79,
+      "elapsed_ms": 20032.44,
+      "server": {
+        "prompt_tokens_processed": 32,
+        "prompt_elapsed_ms": 1357.59,
+        "output_tokens": 57,
+        "decode_elapsed_ms": 18611.04,
+        "generation_tokens_per_second": 3.01
+      }
+    },
+    {
+      "id": "E003",
+      "reference_code": "06",
+      "prediction": {
+        "code": "06",
+        "evidence": "Please make a low unobstructed counter available.",
+        "rationale": "The response requests a change to the physical setup to improve visibility, which falls under general comfort and amenities."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"06\",\n  \"evidence\": \"Please make a low unobstructed counter available.\",\n  \"rationale\": \"The response requests a change to the physical setup to improve visibility, which falls under general comfort and amenities.\"\n}",
+      "raw_code": "06",
+      "first_content_ms": 1603.97,
+      "elapsed_ms": 6608.72,
+      "server": {
+        "prompt_tokens_processed": 34,
+        "prompt_elapsed_ms": 1576.56,
+        "output_tokens": 55,
+        "decode_elapsed_ms": 5003.37,
+        "generation_tokens_per_second": 10.79
+      }
+    },
+    {
+      "id": "E004",
+      "reference_code": "04",
+      "prediction": {
+        "code": "04",
+        "evidence": "Every time I choose my town, the map resets to the capital.",
+        "rationale": "The response highlights a technical issue with the website's navigation, specifically the map function."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"04\",\n  \"evidence\": \"Every time I choose my town, the map resets to the capital.\",\n  \"rationale\": \"The response highlights a technical issue with the website's navigation, specifically the map function.\"\n}",
+      "raw_code": "04",
+      "first_content_ms": 1186.34,
+      "elapsed_ms": 6271.06,
+      "server": {
+        "prompt_tokens_processed": 28,
+        "prompt_elapsed_ms": 1166.12,
+        "output_tokens": 54,
+        "decode_elapsed_ms": 5083.82,
+        "generation_tokens_per_second": 10.43
+      }
+    },
+    {
+      "id": "E005",
+      "reference_code": "08",
+      "prediction": {
+        "code": "04",
+        "evidence": "The card machine always asks about converting currency.",
+        "rationale": "The response highlights a technical issue with the website or online process, specifically the card machine's behavior."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"04\",\n  \"evidence\": \"The card machine always asks about converting currency.\",\n  \"rationale\": \"The response highlights a technical issue with the website or online process, specifically the card machine's behavior.\"\n}",
+      "raw_code": "04",
+      "first_content_ms": 1336.12,
+      "elapsed_ms": 6069.05,
+      "server": {
+        "prompt_tokens_processed": 33,
+        "prompt_elapsed_ms": 1322.76,
+        "output_tokens": 52,
+        "decode_elapsed_ms": 4731.44,
+        "generation_tokens_per_second": 10.78
+      }
+    },
+    {
+      "id": "E006",
+      "reference_code": "04",
+      "prediction": {
+        "code": "04",
+        "evidence": "The form needs to handle retries without duplicating things.",
+        "rationale": "The response highlights an issue with the website's form handling, specifically about duplicates when retrying submissions."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"04\",\n  \"evidence\": \"The form needs to handle retries without duplicating things.\",\n  \"rationale\": \"The response highlights an issue with the website's form handling, specifically about duplicates when retrying submissions.\"\n}",
+      "raw_code": "04",
+      "first_content_ms": 1467.94,
+      "elapsed_ms": 6386.12,
+      "server": {
+        "prompt_tokens_processed": 37,
+        "prompt_elapsed_ms": 1449.37,
+        "output_tokens": 54,
+        "decode_elapsed_ms": 4916.16,
+        "generation_tokens_per_second": 10.78
+      }
+    },
+    {
+      "id": "E007",
+      "reference_code": "05",
+      "prediction": {
+        "code": "05",
+        "evidence": "I got there right at noon to find every window shuts for lunch.",
+        "rationale": "The response highlights the need for staggered lunch breaks to ensure at least one window remains open for service."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"05\",\n  \"evidence\": \"I got there right at noon to find every window shuts for lunch.\",\n  \"rationale\": \"The response highlights the need for staggered lunch breaks to ensure at least one window remains open for service.\"\n}",
+      "raw_code": "05",
+      "first_content_ms": 1117.2,
+      "elapsed_ms": 5944.11,
+      "server": {
+        "prompt_tokens_processed": 28,
+        "prompt_elapsed_ms": 1098.29,
+        "output_tokens": 58,
+        "decode_elapsed_ms": 4825.81,
+        "generation_tokens_per_second": 11.81
+      }
+    },
+    {
+      "id": "E008",
+      "reference_code": "01",
+      "prediction": null,
+      "status": "invalid",
+      "error": "Evidence must be an exact quote of at most 200 characters.",
+      "raw": "{\n  \"code\": \"05\",\n  \"evidence\": \"the trouble is getting more than a handful of people through the counter before lunch\",\n  \"rationale\": \"The response indicates issues with the number of people served before lunch, which relates to the availability and handling of appointment slots.\"\n}",
+      "raw_code": "05",
+      "first_content_ms": 1065.67,
+      "elapsed_ms": 6502.4,
+      "server": {
+        "prompt_tokens_processed": 28,
+        "prompt_elapsed_ms": 1048.26,
+        "output_tokens": 63,
+        "decode_elapsed_ms": 5436.32,
+        "generation_tokens_per_second": 11.4
+      }
+    },
+    {
+      "id": "E009",
+      "reference_code": "09",
+      "prediction": {
+        "code": "08",
+        "evidence": "Please give me a way to prove they were received.",
+        "rationale": "The response requests a method to confirm that the originals were received, which relates to the clarity and availability of receipts or acknowledgements."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"08\",\n  \"evidence\": \"Please give me a way to prove they were received.\",\n  \"rationale\": \"The response requests a method to confirm that the originals were received, which relates to the clarity and availability of receipts or acknowledgements.\"\n}",
+      "raw_code": "08",
+      "first_content_ms": 1418.74,
+      "elapsed_ms": 7298.77,
+      "server": {
+        "prompt_tokens_processed": 32,
+        "prompt_elapsed_ms": 1406.55,
+        "output_tokens": 60,
+        "decode_elapsed_ms": 5879.69,
+        "generation_tokens_per_second": 10.03
+      }
+    },
+    {
+      "id": "E010",
+      "reference_code": "08",
+      "prediction": {
+        "code": "08",
+        "evidence": "I object to being charged twice because the clerk had to print the receipt again.",
+        "rationale": "The response highlights a payment issue, specifically a fee for a reprint of a receipt."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"08\",\n  \"evidence\": \"I object to being charged twice because the clerk had to print the receipt again.\",\n  \"rationale\": \"The response highlights a payment issue, specifically a fee for a reprint of a receipt.\"\n}",
+      "raw_code": "08",
+      "first_content_ms": 1056.71,
+      "elapsed_ms": 6271.23,
+      "server": {
+        "prompt_tokens_processed": 28,
+        "prompt_elapsed_ms": 1039.88,
+        "output_tokens": 56,
+        "decode_elapsed_ms": 5214.14,
+        "generation_tokens_per_second": 10.55
+      }
+    },
+    {
+      "id": "E011",
+      "reference_code": "04",
+      "prediction": {
+        "code": "04",
+        "evidence": "The reset email sends me back to the login screen and never lets me pick a password.",
+        "rationale": "The issue described relates to the digital form (reset email) and the technical error in the online service process."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"04\",\n  \"evidence\": \"The reset email sends me back to the login screen and never lets me pick a password.\",\n  \"rationale\": \"The issue described relates to the digital form (reset email) and the technical error in the online service process.\"\n}",
+      "raw_code": "04",
+      "first_content_ms": 940.37,
+      "elapsed_ms": 6513.64,
+      "server": {
+        "prompt_tokens_processed": 23,
+        "prompt_elapsed_ms": 925.57,
+        "output_tokens": 63,
+        "decode_elapsed_ms": 5573.08,
+        "generation_tokens_per_second": 11.12
+      }
+    },
+    {
+      "id": "E012",
+      "reference_code": "01",
+      "prediction": {
+        "code": "01",
+        "evidence": "It would save a lot of standing around if renewals that need no interview had their own express window.",
+        "rationale": "The response highlights the issue of time waiting, which is related to queues and appointment availability."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"01\",\n  \"evidence\": \"It would save a lot of standing around if renewals that need no interview had their own express window.\",\n  \"rationale\": \"The response highlights the issue of time waiting, which is related to queues and appointment availability.\"\n}",
+      "raw_code": "01",
+      "first_content_ms": 1260.53,
+      "elapsed_ms": 6624.89,
+      "server": {
+        "prompt_tokens_processed": 27,
+        "prompt_elapsed_ms": 1248.7,
+        "output_tokens": 62,
+        "decode_elapsed_ms": 5363.61,
+        "generation_tokens_per_second": 11.37
+      }
+    },
+    {
+      "id": "E013",
+      "reference_code": "04",
+      "prediction": {
+        "code": "04",
+        "evidence": "Please make the Back button on the multi-page form take me to the step I was just on without clearing what I typed.",
+        "rationale": "The request is about the functionality of the website form, specifically the Back button, which falls under the category of the website and online process."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"04\",\n  \"evidence\": \"Please make the Back button on the multi-page form take me to the step I was just on without clearing what I typed.\",\n  \"rationale\": \"The request is about the functionality of the website form, specifically the Back button, which falls under the category of the website and online process.\"\n}",
+      "raw_code": "04",
+      "first_content_ms": 1396.45,
+      "elapsed_ms": 7691.95,
+      "server": {
+        "prompt_tokens_processed": 31,
+        "prompt_elapsed_ms": 1381.48,
+        "output_tokens": 76,
+        "decode_elapsed_ms": 6293.29,
+        "generation_tokens_per_second": 11.92
+      }
+    },
+    {
+      "id": "E014",
+      "reference_code": "05",
+      "prediction": {
+        "code": "05",
+        "evidence": "The building is open but the pickup window stops at one.",
+        "rationale": "The response indicates that the service is not available during the entire day, which relates to the opening hours of the centre."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"05\",\n  \"evidence\": \"The building is open but the pickup window stops at one.\",\n  \"rationale\": \"The response indicates that the service is not available during the entire day, which relates to the opening hours of the centre.\"\n}",
+      "raw_code": "05",
+      "first_content_ms": 1216.38,
+      "elapsed_ms": 7113.91,
+      "server": {
+        "prompt_tokens_processed": 30,
+        "prompt_elapsed_ms": 1196.96,
+        "output_tokens": 59,
+        "decode_elapsed_ms": 5897.24,
+        "generation_tokens_per_second": 9.84
+      }
+    },
+    {
+      "id": "E015",
+      "reference_code": "04",
+      "prediction": {
+        "code": "04",
+        "evidence": "The website search gave a blank screen whenever I used an apostrophe in a street name.",
+        "rationale": "The issue described relates to the functionality of the website, specifically with digital forms and uploads."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"04\",\n  \"evidence\": \"The website search gave a blank screen whenever I used an apostrophe in a street name.\",\n  \"rationale\": \"The issue described relates to the functionality of the website, specifically with digital forms and uploads.\"\n}",
+      "raw_code": "04",
+      "first_content_ms": 1287.33,
+      "elapsed_ms": 7621.12,
+      "server": {
+        "prompt_tokens_processed": 30,
+        "prompt_elapsed_ms": 1272.49,
+        "output_tokens": 59,
+        "decode_elapsed_ms": 6332.34,
+        "generation_tokens_per_second": 9.16
+      }
+    },
+    {
+      "id": "E016",
+      "reference_code": "04",
+      "prediction": {
+        "code": "04",
+        "evidence": "There is a help button that covers the bottom of the form on a small screen.",
+        "rationale": "The issue described relates to the navigation and usability of the website, which falls under the 'Website and online process' category."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"04\",\n  \"evidence\": \"There is a help button that covers the bottom of the form on a small screen.\",\n  \"rationale\": \"The issue described relates to the navigation and usability of the website, which falls under the 'Website and online process' category.\"\n}",
+      "raw_code": "04",
+      "first_content_ms": 1549.54,
+      "elapsed_ms": 7272.74,
+      "server": {
+        "prompt_tokens_processed": 33,
+        "prompt_elapsed_ms": 1437.7,
+        "output_tokens": 65,
+        "decode_elapsed_ms": 5721.71,
+        "generation_tokens_per_second": 11.19
+      }
+    },
+    {
+      "id": "E017",
+      "reference_code": "04",
+      "prediction": {
+        "code": "04",
+        "evidence": "It accepted my postal code until I reached the final screen, then deleted the address and sent me to the beginning.",
+        "rationale": "The response describes a technical error in the online process where the system deleted the address input."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"04\",\n  \"evidence\": \"It accepted my postal code until I reached the final screen, then deleted the address and sent me to the beginning.\",\n  \"rationale\": \"The response describes a technical error in the online process where the system deleted the address input.\"\n}",
+      "raw_code": "04",
+      "first_content_ms": 1089.07,
+      "elapsed_ms": 6488.07,
+      "server": {
+        "prompt_tokens_processed": 29,
+        "prompt_elapsed_ms": 1068.38,
+        "output_tokens": 64,
+        "decode_elapsed_ms": 5398.63,
+        "generation_tokens_per_second": 11.67
+      }
+    },
+    {
+      "id": "E018",
+      "reference_code": "10",
+      "prediction": {
+        "code": "10",
+        "evidence": "All sorted, thanks.",
+        "rationale": "The response indicates no specific area for improvement and expresses satisfaction, fitting the 'No codable improvement' category."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"10\",\n  \"evidence\": \"All sorted, thanks.\",\n  \"rationale\": \"The response indicates no specific area for improvement and expresses satisfaction, fitting the 'No codable improvement' category.\"\n}",
+      "raw_code": "10",
+      "first_content_ms": 509.18,
+      "elapsed_ms": 4806.29,
+      "server": {
+        "prompt_tokens_processed": 11,
+        "prompt_elapsed_ms": 490.58,
+        "output_tokens": 50,
+        "decode_elapsed_ms": 4297.6,
+        "generation_tokens_per_second": 11.4
+      }
+    },
+    {
+      "id": "E019",
+      "reference_code": "02",
+      "prediction": {
+        "code": "02",
+        "evidence": "The guard told the whole line I was holding everyone up when I was trying to find my ID.",
+        "rationale": "The response highlights the staff's lack of discretion and respectful treatment towards the customer."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"02\",\n  \"evidence\": \"The guard told the whole line I was holding everyone up when I was trying to find my ID.\",\n  \"rationale\": \"The response highlights the staff's lack of discretion and respectful treatment towards the customer.\"\n}",
+      "raw_code": "02",
+      "first_content_ms": 2633.09,
+      "elapsed_ms": 9800.92,
+      "server": {
+        "prompt_tokens_processed": 35,
+        "prompt_elapsed_ms": 2616.04,
+        "output_tokens": 59,
+        "decode_elapsed_ms": 7166.21,
+        "generation_tokens_per_second": 8.09
+      }
+    },
+    {
+      "id": "E020",
+      "reference_code": "08",
+      "prediction": {
+        "code": "08",
+        "evidence": "Once a refund is agreed, it shouldn't take three visits to get the money back.",
+        "rationale": "The response highlights a problem with the payment process, specifically the number of visits required to receive a refund, which falls under the category of fees and payment."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"08\",\n  \"evidence\": \"Once a refund is agreed, it shouldn't take three visits to get the money back.\",\n  \"rationale\": \"The response highlights a problem with the payment process, specifically the number of visits required to receive a refund, which falls under the category of fees and payment.\"\n}",
+      "raw_code": "08",
+      "first_content_ms": 1545.75,
+      "elapsed_ms": 11629.25,
+      "server": {
+        "prompt_tokens_processed": 35,
+        "prompt_elapsed_ms": 1522.38,
+        "output_tokens": 72,
+        "decode_elapsed_ms": 10082.66,
+        "generation_tokens_per_second": 7.04
+      }
+    },
+    {
+      "id": "E021",
+      "reference_code": "10",
+      "prediction": {
+        "code": "10",
+        "evidence": "I was accompanying my neighbour and stayed in the car.",
+        "rationale": "The response does not provide an actionable improvement suggestion and instead describes a personal experience unrelated to the service centre's operations."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"10\",\n  \"evidence\": \"I was accompanying my neighbour and stayed in the car.\",\n  \"rationale\": \"The response does not provide an actionable improvement suggestion and instead describes a personal experience unrelated to the service centre's operations.\"\n}",
+      "raw_code": "10",
+      "first_content_ms": 689.64,
+      "elapsed_ms": 6052.64,
+      "server": {
+        "prompt_tokens_processed": 16,
+        "prompt_elapsed_ms": 670.05,
+        "output_tokens": 57,
+        "decode_elapsed_ms": 5362.62,
+        "generation_tokens_per_second": 10.44
+      }
+    },
+    {
+      "id": "E022",
+      "reference_code": "01",
+      "prediction": {
+        "code": "01",
+        "evidence": "If someone cancels an appointment, offer it to the next person on a waiting list instead of leaving the slot empty.",
+        "rationale": "This suggestion focuses on improving the availability of appointment slots, which aligns with the definition of queues and appointment availability."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"01\",\n  \"evidence\": \"If someone cancels an appointment, offer it to the next person on a waiting list instead of leaving the slot empty.\",\n  \"rationale\": \"This suggestion focuses on improving the availability of appointment slots, which aligns with the definition of queues and appointment availability.\"\n}",
+      "raw_code": "01",
+      "first_content_ms": 1574.39,
+      "elapsed_ms": 9377.97,
+      "server": {
+        "prompt_tokens_processed": 30,
+        "prompt_elapsed_ms": 1552.78,
+        "output_tokens": 70,
+        "decode_elapsed_ms": 7802.93,
+        "generation_tokens_per_second": 8.84
+      }
+    },
+    {
+      "id": "E023",
+      "reference_code": "06",
+      "prediction": {
+        "code": "07",
+        "evidence": "The only surface for signing is a standing shelf I can't reach from my chair.",
+        "rationale": "The response highlights the need for better facilities and comfort, specifically addressing the height of the signing surface."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"07\",\n  \"evidence\": \"The only surface for signing is a standing shelf I can't reach from my chair.\",\n  \"rationale\": \"The response highlights the need for better facilities and comfort, specifically addressing the height of the signing surface.\"\n}",
+      "raw_code": "07",
+      "first_content_ms": 1184.81,
+      "elapsed_ms": 7947.68,
+      "server": {
+        "prompt_tokens_processed": 30,
+        "prompt_elapsed_ms": 1167.25,
+        "output_tokens": 60,
+        "decode_elapsed_ms": 6760.89,
+        "generation_tokens_per_second": 8.73
+      }
+    },
+    {
+      "id": "E024",
+      "reference_code": "08",
+      "prediction": {
+        "code": "08",
+        "evidence": "Please say whether the fee is per document or per application. I only found the difference when the cashier rang it up.",
+        "rationale": "The response highlights a fee-related issue, specifically the lack of clarity on how fees are structured, which falls under the 'Fees and payment' category."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"08\",\n  \"evidence\": \"Please say whether the fee is per document or per application. I only found the difference when the cashier rang it up.\",\n  \"rationale\": \"The response highlights a fee-related issue, specifically the lack of clarity on how fees are structured, which falls under the 'Fees and payment' category.\"\n}",
+      "raw_code": "08",
+      "first_content_ms": 1498.99,
+      "elapsed_ms": 11274.1,
+      "server": {
+        "prompt_tokens_processed": 30,
+        "prompt_elapsed_ms": 1473.08,
+        "output_tokens": 78,
+        "decode_elapsed_ms": 9771.7,
+        "generation_tokens_per_second": 7.88
+      }
+    },
+    {
+      "id": "E025",
+      "reference_code": "09",
+      "prediction": {
+        "code": "09",
+        "evidence": "Give me a date for the next update and contact me then.",
+        "rationale": "The response requests case updates and a specific follow-up date, fitting the description of the 'Case updates and follow-up' category."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"09\",\n  \"evidence\": \"Give me a date for the next update and contact me then.\",\n  \"rationale\": \"The response requests case updates and a specific follow-up date, fitting the description of the 'Case updates and follow-up' category.\"\n}",
+      "raw_code": "09",
+      "first_content_ms": 1344.79,
+      "elapsed_ms": 9242.71,
+      "server": {
+        "prompt_tokens_processed": 32,
+        "prompt_elapsed_ms": 1320.25,
+        "output_tokens": 62,
+        "decode_elapsed_ms": 7895.12,
+        "generation_tokens_per_second": 7.73
+      }
+    },
+    {
+      "id": "E026",
+      "reference_code": "09",
+      "prediction": {
+        "code": "04",
+        "evidence": "I'd like the portal to say which stage it's at and who has it now.",
+        "rationale": "The request for more detailed information about the status and handling of the case falls under the category of information and instructions."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"04\",\n  \"evidence\": \"I'd like the portal to say which stage it's at and who has it now.\",\n  \"rationale\": \"The request for more detailed information about the status and handling of the case falls under the category of information and instructions.\"\n}",
+      "raw_code": "04",
+      "first_content_ms": 1758.64,
+      "elapsed_ms": 15269.61,
+      "server": {
+        "prompt_tokens_processed": 33,
+        "prompt_elapsed_ms": 1733.25,
+        "output_tokens": 64,
+        "decode_elapsed_ms": 13508.58,
+        "generation_tokens_per_second": 4.66
+      }
+    },
+    {
+      "id": "E027",
+      "reference_code": "06",
+      "prediction": {
+        "code": "06",
+        "evidence": "The entrance ramp ends in a loose mat that catches the small front wheels on my chair.",
+        "rationale": "The response highlights a specific access need related to the physical accessibility of the entrance."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"06\",\n  \"evidence\": \"The entrance ramp ends in a loose mat that catches the small front wheels on my chair.\",\n  \"rationale\": \"The response highlights a specific access need related to the physical accessibility of the entrance.\"\n}",
+      "raw_code": "06",
+      "first_content_ms": 968.2,
+      "elapsed_ms": 9240.11,
+      "server": {
+        "prompt_tokens_processed": 24,
+        "prompt_elapsed_ms": 943.23,
+        "output_tokens": 57,
+        "decode_elapsed_ms": 8268.25,
+        "generation_tokens_per_second": 6.77
+      }
+    },
+    {
+      "id": "E028",
+      "reference_code": "05",
+      "prediction": {
+        "code": "05",
+        "evidence": "The branch closes all day Wednesday for back-office work.",
+        "rationale": "The response highlights the need for the centre to maintain at least one service window open on a specific day when the centre is otherwise closed."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"05\",\n  \"evidence\": \"The branch closes all day Wednesday for back-office work.\",\n  \"rationale\": \"The response highlights the need for the centre to maintain at least one service window open on a specific day when the centre is otherwise closed.\"\n}",
+      "raw_code": "05",
+      "first_content_ms": 2280.35,
+      "elapsed_ms": 11526.55,
+      "server": {
+        "prompt_tokens_processed": 26,
+        "prompt_elapsed_ms": 2255.41,
+        "output_tokens": 61,
+        "decode_elapsed_ms": 9247.5,
+        "generation_tokens_per_second": 6.49
+      }
+    },
+    {
+      "id": "E029",
+      "reference_code": "03",
+      "prediction": {
+        "code": "03",
+        "evidence": "Spell out whether a lease counts and how recent a bill has to be.",
+        "rationale": "The response requests clarification on the type of proof of residence acceptable and its requirements, which falls under the category of information and instructions."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"03\",\n  \"evidence\": \"Spell out whether a lease counts and how recent a bill has to be.\",\n  \"rationale\": \"The response requests clarification on the type of proof of residence acceptable and its requirements, which falls under the category of information and instructions.\"\n}",
+      "raw_code": "03",
+      "first_content_ms": 1670.23,
+      "elapsed_ms": 13216.02,
+      "server": {
+        "prompt_tokens_processed": 30,
+        "prompt_elapsed_ms": 1644.45,
+        "output_tokens": 64,
+        "decode_elapsed_ms": 11543.73,
+        "generation_tokens_per_second": 5.46
+      }
+    },
+    {
+      "id": "E030",
+      "reference_code": "02",
+      "prediction": null,
+      "status": "invalid",
+      "error": "Evidence must be an exact quote of at most 200 characters.",
+      "raw": "{\n  \"code\": \"02\",\n  \"evidence\": \"the two people at the counter had a conversation over my head the whole time\",\n  \"rationale\": \"The response indicates a lack of respectful treatment by the staff, which falls under the category of staff interaction.\"\n}",
+      "raw_code": "02",
+      "first_content_ms": 1265.28,
+      "elapsed_ms": 12385.16,
+      "server": {
+        "prompt_tokens_processed": 30,
+        "prompt_elapsed_ms": 1237.2,
+        "output_tokens": 60,
+        "decode_elapsed_ms": 11117.98,
+        "generation_tokens_per_second": 5.31
+      }
+    },
+    {
+      "id": "E031",
+      "reference_code": "06",
+      "prediction": {
+        "code": "06",
+        "evidence": "I can manage the walk to the building but can't stand for forty minutes.",
+        "rationale": "The response highlights the discomfort of standing for a long time, which relates to the physical accessibility and comfort of the facilities."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"06\",\n  \"evidence\": \"I can manage the walk to the building but can't stand for forty minutes.\",\n  \"rationale\": \"The response highlights the discomfort of standing for a long time, which relates to the physical accessibility and comfort of the facilities.\"\n}",
+      "raw_code": "06",
+      "first_content_ms": 1659.61,
+      "elapsed_ms": 11353.05,
+      "server": {
+        "prompt_tokens_processed": 32,
+        "prompt_elapsed_ms": 1633.04,
+        "output_tokens": 63,
+        "decode_elapsed_ms": 9691.51,
+        "generation_tokens_per_second": 6.4
+      }
+    },
+    {
+      "id": "E032",
+      "reference_code": "03",
+      "prediction": null,
+      "status": "invalid",
+      "error": "Evidence must be an exact quote of at most 200 characters.",
+      "raw": "{\n  \"code\": \"03\",\n  \"evidence\": \"the issue is that she said I could come without a witness and the desk told me a witness was mandatory.\",\n  \"rationale\": \"The response highlights a discrepancy in the information provided by staff, indicating a problem with the clarity and consistency of instructions.\"\n}",
+      "raw_code": "03",
+      "first_content_ms": 1703.13,
+      "elapsed_ms": 24791.43,
+      "server": {
+        "prompt_tokens_processed": 33,
+        "prompt_elapsed_ms": 1674.12,
+        "output_tokens": 68,
+        "decode_elapsed_ms": 23087.59,
+        "generation_tokens_per_second": 2.9
+      }
+    },
+    {
+      "id": "E033",
+      "reference_code": "04",
+      "prediction": {
+        "code": "04",
+        "evidence": "When I sign in through the identity service, the centre's portal keeps me logged out.",
+        "rationale": "The issue described relates to the website and online process, specifically the portal's functionality."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"04\",\n  \"evidence\": \"When I sign in through the identity service, the centre's portal keeps me logged out.\",\n  \"rationale\": \"The issue described relates to the website and online process, specifically the portal's functionality.\"\n}",
+      "raw_code": "04",
+      "first_content_ms": 3311.74,
+      "elapsed_ms": 25228.32,
+      "server": {
+        "prompt_tokens_processed": 30,
+        "prompt_elapsed_ms": 3271.16,
+        "output_tokens": 58,
+        "decode_elapsed_ms": 21917.4,
+        "generation_tokens_per_second": 2.6
+      }
+    },
+    {
+      "id": "E034",
+      "reference_code": "03",
+      "prediction": {
+        "code": "03",
+        "evidence": "I can find a page for each record, but no one says which to change first.",
+        "rationale": "The response highlights the need for clearer instructions on the process of changing a name on multiple records."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"03\",\n  \"evidence\": \"I can find a page for each record, but no one says which to change first.\",\n  \"rationale\": \"The response highlights the need for clearer instructions on the process of changing a name on multiple records.\"\n}",
+      "raw_code": "03",
+      "first_content_ms": 2168.74,
+      "elapsed_ms": 13551.04,
+      "server": {
+        "prompt_tokens_processed": 38,
+        "prompt_elapsed_ms": 2123.43,
+        "output_tokens": 60,
+        "decode_elapsed_ms": 11380.71,
+        "generation_tokens_per_second": 5.18
+      }
+    },
+    {
+      "id": "E035",
+      "reference_code": "09",
+      "prediction": {
+        "code": "09",
+        "evidence": "Please confirm when a correction is applied.",
+        "rationale": "The response requests updates on a specific submitted case, which aligns with the category definition for case updates and follow-up."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"09\",\n  \"evidence\": \"Please confirm when a correction is applied.\",\n  \"rationale\": \"The response requests updates on a specific submitted case, which aligns with the category definition for case updates and follow-up.\"\n}",
+      "raw_code": "09",
+      "first_content_ms": 1676.46,
+      "elapsed_ms": 37886.22,
+      "server": {
+        "prompt_tokens_processed": 33,
+        "prompt_elapsed_ms": 1650.39,
+        "output_tokens": 55,
+        "decode_elapsed_ms": 36207.59,
+        "generation_tokens_per_second": 1.49
+      }
+    },
+    {
+      "id": "E036",
+      "reference_code": "08",
+      "prediction": {
+        "code": "08",
+        "evidence": "A breakdown would help me claim the cost back.",
+        "rationale": "The response highlights a need for transparency in the payment process, specifically regarding the breakdown of costs on the receipt."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"08\",\n  \"evidence\": \"A breakdown would help me claim the cost back.\",\n  \"rationale\": \"The response highlights a need for transparency in the payment process, specifically regarding the breakdown of costs on the receipt.\"\n}",
+      "raw_code": "08",
+      "first_content_ms": 1383.47,
+      "elapsed_ms": 6943.69,
+      "server": {
+        "prompt_tokens_processed": 29,
+        "prompt_elapsed_ms": 1351.65,
+        "output_tokens": 55,
+        "decode_elapsed_ms": 5559.15,
+        "generation_tokens_per_second": 9.71
+      }
+    },
+    {
+      "id": "E037",
+      "reference_code": "01",
+      "prediction": {
+        "code": "01",
+        "evidence": "By the time I was called, I'd had to extend my parking twice.",
+        "rationale": "The response indicates a frustration with the waiting time, which aligns with the category description for queues and appointment availability."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"01\",\n  \"evidence\": \"By the time I was called, I'd had to extend my parking twice.\",\n  \"rationale\": \"The response indicates a frustration with the waiting time, which aligns with the category description for queues and appointment availability.\"\n}",
+      "raw_code": "01",
+      "first_content_ms": 2033.78,
+      "elapsed_ms": 25362.33,
+      "server": {
+        "prompt_tokens_processed": 33,
+        "prompt_elapsed_ms": 2001.1,
+        "output_tokens": 62,
+        "decode_elapsed_ms": 23338.04,
+        "generation_tokens_per_second": 2.61
+      }
+    },
+    {
+      "id": "E038",
+      "reference_code": "04",
+      "prediction": {
+        "code": "04",
+        "evidence": "The upload showed complete, then the attachment vanished when I clicked Next.",
+        "rationale": "The response describes a technical error with the digital form, specifically an issue with the upload process."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"04\",\n  \"evidence\": \"The upload showed complete, then the attachment vanished when I clicked Next.\",\n  \"rationale\": \"The response describes a technical error with the digital form, specifically an issue with the upload process.\"\n}",
+      "raw_code": "04",
+      "first_content_ms": 1111.12,
+      "elapsed_ms": 44492.58,
+      "server": {
+        "prompt_tokens_processed": 28,
+        "prompt_elapsed_ms": 1081.7,
+        "output_tokens": 56,
+        "decode_elapsed_ms": 43361.11,
+        "generation_tokens_per_second": 1.27
+      }
+    },
+    {
+      "id": "E039",
+      "reference_code": "05",
+      "prediction": {
+        "code": "05",
+        "evidence": "The town office should open one Saturday a month.",
+        "rationale": "The respondent suggests opening the office on a Saturday, which relates to the days or hours the centre is open."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"05\",\n  \"evidence\": \"The town office should open one Saturday a month.\",\n  \"rationale\": \"The respondent suggests opening the office on a Saturday, which relates to the days or hours the centre is open.\"\n}",
+      "raw_code": "05",
+      "first_content_ms": 2821.93,
+      "elapsed_ms": 201286.11,
+      "server": {
+        "prompt_tokens_processed": 28,
+        "prompt_elapsed_ms": 2655.73,
+        "output_tokens": 55,
+        "decode_elapsed_ms": 198414.86,
+        "generation_tokens_per_second": 0.27
+      }
+    },
+    {
+      "id": "E040",
+      "reference_code": "01",
+      "prediction": {
+        "code": "01",
+        "evidence": "Let me wait outside and send an alert when there are two numbers ahead of mine.",
+        "rationale": "The respondent wants an alert system to avoid missing their turn, indicating issues with queue handling."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"01\",\n  \"evidence\": \"Let me wait outside and send an alert when there are two numbers ahead of mine.\",\n  \"rationale\": \"The respondent wants an alert system to avoid missing their turn, indicating issues with queue handling.\"\n}",
+      "raw_code": "01",
+      "first_content_ms": 6159.9,
+      "elapsed_ms": 79140.58,
+      "server": {
+        "prompt_tokens_processed": 32,
+        "prompt_elapsed_ms": 5977.79,
+        "output_tokens": 58,
+        "decode_elapsed_ms": 72966.88,
+        "generation_tokens_per_second": 0.78
+      }
+    },
+    {
+      "id": "E041",
+      "reference_code": "08",
+      "prediction": {
+        "code": "08",
+        "evidence": "Make the exemption available at the payment step without making us pay and ask for it back later.",
+        "rationale": "The response highlights a fee-related issue, specifically the payment process for a fee exemption."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"08\",\n  \"evidence\": \"Make the exemption available at the payment step without making us pay and ask for it back later.\",\n  \"rationale\": \"The response highlights a fee-related issue, specifically the payment process for a fee exemption.\"\n}",
+      "raw_code": "08",
+      "first_content_ms": 1520.35,
+      "elapsed_ms": 5875.75,
+      "server": {
+        "prompt_tokens_processed": 35,
+        "prompt_elapsed_ms": 1414.72,
+        "output_tokens": 59,
+        "decode_elapsed_ms": 4354.26,
+        "generation_tokens_per_second": 13.32
+      }
+    },
+    {
+      "id": "E042",
+      "reference_code": "02",
+      "prediction": {
+        "code": "02",
+        "evidence": "I watched a clerk mock the way a visitor pronounced their address.",
+        "rationale": "The response highlights a lack of respectful treatment by staff, which falls under the category of staff interaction."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"02\",\n  \"evidence\": \"I watched a clerk mock the way a visitor pronounced their address.\",\n  \"rationale\": \"The response highlights a lack of respectful treatment by staff, which falls under the category of staff interaction.\"\n}",
+      "raw_code": "02",
+      "first_content_ms": 935.81,
+      "elapsed_ms": 7585.03,
+      "server": {
+        "prompt_tokens_processed": 25,
+        "prompt_elapsed_ms": 915.61,
+        "output_tokens": 56,
+        "decode_elapsed_ms": 6646.62,
+        "generation_tokens_per_second": 8.27
+      }
+    },
+    {
+      "id": "E043",
+      "reference_code": "01",
+      "prediction": {
+        "code": "01",
+        "evidence": "People with scheduled visits and walk-ins need different queues.",
+        "rationale": "The response highlights the issue of queue handling, specifically that scheduled visits and walk-ins are not being managed separately, which affects the waiting time and appointment availability."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"01\",\n  \"evidence\": \"People with scheduled visits and walk-ins need different queues.\",\n  \"rationale\": \"The response highlights the issue of queue handling, specifically that scheduled visits and walk-ins are not being managed separately, which affects the waiting time and appointment availability.\"\n}",
+      "raw_code": "01",
+      "first_content_ms": 1392.79,
+      "elapsed_ms": 13531.95,
+      "server": {
+        "prompt_tokens_processed": 32,
+        "prompt_elapsed_ms": 1327.74,
+        "output_tokens": 65,
+        "decode_elapsed_ms": 12138.87,
+        "generation_tokens_per_second": 5.27
+      }
+    },
+    {
+      "id": "E044",
+      "reference_code": "06",
+      "prediction": {
+        "code": "06",
+        "evidence": "Put a hearing loop at the counter that handles interviews. I can't follow through thick glass even when the clerk speaks up.",
+        "rationale": "The response highlights the need for an amenity (hearing loop) to improve the physical accessibility for people with hearing impairments."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"06\",\n  \"evidence\": \"Put a hearing loop at the counter that handles interviews. I can't follow through thick glass even when the clerk speaks up.\",\n  \"rationale\": \"The response highlights the need for an amenity (hearing loop) to improve the physical accessibility for people with hearing impairments.\"\n}",
+      "raw_code": "06",
+      "first_content_ms": 1409.21,
+      "elapsed_ms": 8266.09,
+      "server": {
+        "prompt_tokens_processed": 31,
+        "prompt_elapsed_ms": 1381.94,
+        "output_tokens": 74,
+        "decode_elapsed_ms": 6856.2,
+        "generation_tokens_per_second": 10.65
+      }
+    },
+    {
+      "id": "E045",
+      "reference_code": "09",
+      "prediction": {
+        "code": "09",
+        "evidence": "Send a warning before closing a pending case. I found mine marked abandoned because a reply never reached me.",
+        "rationale": "The response requests updates on a specific submitted case, which aligns with the category definition for case updates and follow-up."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"09\",\n  \"evidence\": \"Send a warning before closing a pending case. I found mine marked abandoned because a reply never reached me.\",\n  \"rationale\": \"The response requests updates on a specific submitted case, which aligns with the category definition for case updates and follow-up.\"\n}",
+      "raw_code": "09",
+      "first_content_ms": 1340.98,
+      "elapsed_ms": 7175.72,
+      "server": {
+        "prompt_tokens_processed": 27,
+        "prompt_elapsed_ms": 1307.93,
+        "output_tokens": 68,
+        "decode_elapsed_ms": 5834.0,
+        "generation_tokens_per_second": 11.48
+      }
+    },
+    {
+      "id": "E046",
+      "reference_code": "02",
+      "prediction": {
+        "code": "02",
+        "evidence": "the man delivering them spoke as if I were trying to cheat the system",
+        "rationale": "The response indicates an issue with the staff interaction, specifically the tone and attitude of the staff member."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"02\",\n  \"evidence\": \"the man delivering them spoke as if I were trying to cheat the system\",\n  \"rationale\": \"The response indicates an issue with the staff interaction, specifically the tone and attitude of the staff member.\"\n}",
+      "raw_code": "02",
+      "first_content_ms": 1155.27,
+      "elapsed_ms": 6213.39,
+      "server": {
+        "prompt_tokens_processed": 29,
+        "prompt_elapsed_ms": 1130.88,
+        "output_tokens": 58,
+        "decode_elapsed_ms": 5057.08,
+        "generation_tokens_per_second": 11.27
+      }
+    },
+    {
+      "id": "E047",
+      "reference_code": "06",
+      "prediction": {
+        "code": "06",
+        "evidence": "Please make the lift controls readable by touch.",
+        "rationale": "The request for touch-readable lift controls relates to the physical accessibility of the building."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"06\",\n  \"evidence\": \"Please make the lift controls readable by touch.\",\n  \"rationale\": \"The request for touch-readable lift controls relates to the physical accessibility of the building.\"\n}",
+      "raw_code": "06",
+      "first_content_ms": 1207.46,
+      "elapsed_ms": 5888.43,
+      "server": {
+        "prompt_tokens_processed": 29,
+        "prompt_elapsed_ms": 1185.13,
+        "output_tokens": 48,
+        "decode_elapsed_ms": 4679.41,
+        "generation_tokens_per_second": 10.04
+      }
+    },
+    {
+      "id": "E048",
+      "reference_code": "07",
+      "prediction": {
+        "code": "07",
+        "evidence": "The music in the waiting area is so loud that everyone has to talk over it.",
+        "rationale": "The response highlights the discomfort caused by the loud music in the waiting area, which falls under general amenities and comfort."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"07\",\n  \"evidence\": \"The music in the waiting area is so loud that everyone has to talk over it.\",\n  \"rationale\": \"The response highlights the discomfort caused by the loud music in the waiting area, which falls under general amenities and comfort.\"\n}",
+      "raw_code": "07",
+      "first_content_ms": 1023.25,
+      "elapsed_ms": 6292.36,
+      "server": {
+        "prompt_tokens_processed": 28,
+        "prompt_elapsed_ms": 997.62,
+        "output_tokens": 63,
+        "decode_elapsed_ms": 5267.73,
+        "generation_tokens_per_second": 11.77
+      }
+    },
+    {
+      "id": "E049",
+      "reference_code": "10",
+      "prediction": {
+        "code": "10",
+        "evidence": "I've got nothing specific. Maybe just make things better generally.",
+        "rationale": "The response does not provide a specific actionable theme, hence no clear improvement can be coded."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"10\",\n  \"evidence\": \"I've got nothing specific. Maybe just make things better generally.\",\n  \"rationale\": \"The response does not provide a specific actionable theme, hence no clear improvement can be coded.\"\n}",
+      "raw_code": "10",
+      "first_content_ms": 1040.33,
+      "elapsed_ms": 6883.85,
+      "server": {
+        "prompt_tokens_processed": 19,
+        "prompt_elapsed_ms": 1021.97,
+        "output_tokens": 54,
+        "decode_elapsed_ms": 5841.15,
+        "generation_tokens_per_second": 9.07
+      }
+    },
+    {
+      "id": "E050",
+      "reference_code": "07",
+      "prediction": {
+        "code": "07",
+        "evidence": "A canopy over the waiting area would make it tolerable.",
+        "rationale": "The response highlights the need for better facilities and comfort, specifically mentioning the waiting area's lack of shade."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"07\",\n  \"evidence\": \"A canopy over the waiting area would make it tolerable.\",\n  \"rationale\": \"The response highlights the need for better facilities and comfort, specifically mentioning the waiting area's lack of shade.\"\n}",
+      "raw_code": "07",
+      "first_content_ms": 1318.67,
+      "elapsed_ms": 8974.39,
+      "server": {
+        "prompt_tokens_processed": 27,
+        "prompt_elapsed_ms": 1295.51,
+        "output_tokens": 56,
+        "decode_elapsed_ms": 7655.78,
+        "generation_tokens_per_second": 7.18
+      }
+    },
+    {
+      "id": "E051",
+      "reference_code": "05",
+      "prediction": {
+        "code": "05",
+        "evidence": "Even a short evening window once per month would help caregivers who can't get there during the day.",
+        "rationale": "The response suggests that extending the opening hours would benefit certain users, making it a clear request for improved availability."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"05\",\n  \"evidence\": \"Even a short evening window once per month would help caregivers who can't get there during the day.\",\n  \"rationale\": \"The response suggests that extending the opening hours would benefit certain users, making it a clear request for improved availability.\"\n}",
+      "raw_code": "05",
+      "first_content_ms": 972.28,
+      "elapsed_ms": 10186.54,
+      "server": {
+        "prompt_tokens_processed": 26,
+        "prompt_elapsed_ms": 950.72,
+        "output_tokens": 65,
+        "decode_elapsed_ms": 9212.2,
+        "generation_tokens_per_second": 6.95
+      }
+    },
+    {
+      "id": "E052",
+      "reference_code": "10",
+      "prediction": {
+        "code": "10",
+        "evidence": "No view either way. This was my first time and I have nothing to compare it with.",
+        "rationale": "The respondent did not provide any specific feedback on an actionable theme."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"10\",\n  \"evidence\": \"No view either way. This was my first time and I have nothing to compare it with.\",\n  \"rationale\": \"The respondent did not provide any specific feedback on an actionable theme.\"\n}",
+      "raw_code": "10",
+      "first_content_ms": 1187.5,
+      "elapsed_ms": 8104.53,
+      "server": {
+        "prompt_tokens_processed": 25,
+        "prompt_elapsed_ms": 1158.11,
+        "output_tokens": 55,
+        "decode_elapsed_ms": 6915.76,
+        "generation_tokens_per_second": 7.81
+      }
+    },
+    {
+      "id": "E053",
+      "reference_code": "01",
+      "prediction": {
+        "code": "01",
+        "evidence": "six weeks out",
+        "rationale": "The response indicates a long wait time for an appointment, which relates to the queue and appointment availability category."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"01\",\n  \"evidence\": \"six weeks out\",\n  \"rationale\": \"The response indicates a long wait time for an appointment, which relates to the queue and appointment availability category.\"\n}",
+      "raw_code": "01",
+      "first_content_ms": 1244.73,
+      "elapsed_ms": 6224.78,
+      "server": {
+        "prompt_tokens_processed": 29,
+        "prompt_elapsed_ms": 1223.08,
+        "output_tokens": 48,
+        "decode_elapsed_ms": 4978.38,
+        "generation_tokens_per_second": 9.44
+      }
+    },
+    {
+      "id": "E054",
+      "reference_code": "07",
+      "prediction": {
+        "code": "07",
+        "evidence": "A little privacy between the writing desks would stop us reading the forms of strangers sitting beside us.",
+        "rationale": "The request for privacy between desks relates to the general comfort and amenities of the physical space."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"07\",\n  \"evidence\": \"A little privacy between the writing desks would stop us reading the forms of strangers sitting beside us.\",\n  \"rationale\": \"The request for privacy between desks relates to the general comfort and amenities of the physical space.\"\n}",
+      "raw_code": "07",
+      "first_content_ms": 1714.61,
+      "elapsed_ms": 7963.41,
+      "server": {
+        "prompt_tokens_processed": 25,
+        "prompt_elapsed_ms": 1663.06,
+        "output_tokens": 60,
+        "decode_elapsed_ms": 6277.29,
+        "generation_tokens_per_second": 9.4
+      }
+    },
+    {
+      "id": "E055",
+      "reference_code": "01",
+      "prediction": {
+        "code": "01",
+        "evidence": "I had all my papers and still couldn't get an appointment before my travel date.",
+        "rationale": "The response highlights the issue of not being able to get an appointment in time, which relates to the availability of appointment slots."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"01\",\n  \"evidence\": \"I had all my papers and still couldn't get an appointment before my travel date.\",\n  \"rationale\": \"The response highlights the issue of not being able to get an appointment in time, which relates to the availability of appointment slots.\"\n}",
+      "raw_code": "01",
+      "first_content_ms": 1132.92,
+      "elapsed_ms": 6472.06,
+      "server": {
+        "prompt_tokens_processed": 33,
+        "prompt_elapsed_ms": 1108.92,
+        "output_tokens": 65,
+        "decode_elapsed_ms": 5336.54,
+        "generation_tokens_per_second": 11.99
+      }
+    },
+    {
+      "id": "E056",
+      "reference_code": "05",
+      "prediction": {
+        "code": "05",
+        "evidence": "A midday closure on the only day the mobile office comes to our village cuts the visit in half.",
+        "rationale": "The respondent is requesting that the mobile office remain open during lunch hours, which directly relates to the opening hours of the service."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"05\",\n  \"evidence\": \"A midday closure on the only day the mobile office comes to our village cuts the visit in half.\",\n  \"rationale\": \"The respondent is requesting that the mobile office remain open during lunch hours, which directly relates to the opening hours of the service.\"\n}",
+      "raw_code": "05",
+      "first_content_ms": 1200.52,
+      "elapsed_ms": 6848.36,
+      "server": {
+        "prompt_tokens_processed": 33,
+        "prompt_elapsed_ms": 1182.65,
+        "output_tokens": 69,
+        "decode_elapsed_ms": 5646.76,
+        "generation_tokens_per_second": 12.04
+      }
+    },
+    {
+      "id": "E057",
+      "reference_code": "10",
+      "prediction": {
+        "code": "10",
+        "evidence": "Leave it as it is.",
+        "rationale": "The response indicates no specific area for improvement and expresses satisfaction with the current service."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"10\",\n  \"evidence\": \"Leave it as it is.\",\n  \"rationale\": \"The response indicates no specific area for improvement and expresses satisfaction with the current service.\"\n}",
+      "raw_code": "10",
+      "first_content_ms": 907.92,
+      "elapsed_ms": 4387.55,
+      "server": {
+        "prompt_tokens_processed": 24,
+        "prompt_elapsed_ms": 888.0,
+        "output_tokens": 45,
+        "decode_elapsed_ms": 3478.91,
+        "generation_tokens_per_second": 12.65
+      }
+    },
+    {
+      "id": "E058",
+      "reference_code": "03",
+      "prediction": {
+        "code": "03",
+        "evidence": "I couldn't tell if the dates were asking when I moved in or when the lease started.",
+        "rationale": "The response highlights confusion about the clarity of instructions, specifically regarding the interpretation of dates in a form."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"03\",\n  \"evidence\": \"I couldn't tell if the dates were asking when I moved in or when the lease started.\",\n  \"rationale\": \"The response highlights confusion about the clarity of instructions, specifically regarding the interpretation of dates in a form.\"\n}",
+      "raw_code": "03",
+      "first_content_ms": 1632.48,
+      "elapsed_ms": 10372.94,
+      "server": {
+        "prompt_tokens_processed": 33,
+        "prompt_elapsed_ms": 1610.59,
+        "output_tokens": 62,
+        "decode_elapsed_ms": 8741.09,
+        "generation_tokens_per_second": 6.98
+      }
+    },
+    {
+      "id": "E059",
+      "reference_code": "08",
+      "prediction": {
+        "code": "08",
+        "evidence": "I need a fee receipt with the office's tax details. The slip printed by the bank terminal is all I was given.",
+        "rationale": "The response requests a fee receipt, which is related to the availability and transparency of payment methods and receipts."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"08\",\n  \"evidence\": \"I need a fee receipt with the office's tax details. The slip printed by the bank terminal is all I was given.\",\n  \"rationale\": \"The response requests a fee receipt, which is related to the availability and transparency of payment methods and receipts.\"\n}",
+      "raw_code": "08",
+      "first_content_ms": 1117.76,
+      "elapsed_ms": 7964.46,
+      "server": {
+        "prompt_tokens_processed": 31,
+        "prompt_elapsed_ms": 1092.77,
+        "output_tokens": 69,
+        "decode_elapsed_ms": 6844.53,
+        "generation_tokens_per_second": 9.93
+      }
+    },
+    {
+      "id": "E060",
+      "reference_code": "09",
+      "prediction": {
+        "code": "09",
+        "evidence": "I just need to know whether the extra document was accepted so I can stop resending it.",
+        "rationale": "The response requests updates on a specific submitted case, which aligns with the category definition for case updates and follow-up."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"09\",\n  \"evidence\": \"I just need to know whether the extra document was accepted so I can stop resending it.\",\n  \"rationale\": \"The response requests updates on a specific submitted case, which aligns with the category definition for case updates and follow-up.\"\n}",
+      "raw_code": "09",
+      "first_content_ms": 1446.58,
+      "elapsed_ms": 7346.51,
+      "server": {
+        "prompt_tokens_processed": 38,
+        "prompt_elapsed_ms": 1425.84,
+        "output_tokens": 66,
+        "decode_elapsed_ms": 5898.92,
+        "generation_tokens_per_second": 11.02
+      }
+    },
+    {
+      "id": "E061",
+      "reference_code": "05",
+      "prediction": {
+        "code": "05",
+        "evidence": "You offer plenty of slots while I'm on shift. What I need is a morning before seven or service after six.",
+        "rationale": "The respondent is requesting specific opening hours, which falls under the category of days or hours during which the centre offers service."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"05\",\n  \"evidence\": \"You offer plenty of slots while I'm on shift. What I need is a morning before seven or service after six.\",\n  \"rationale\": \"The respondent is requesting specific opening hours, which falls under the category of days or hours during which the centre offers service.\"\n}",
+      "raw_code": "05",
+      "first_content_ms": 1175.48,
+      "elapsed_ms": 7846.48,
+      "server": {
+        "prompt_tokens_processed": 30,
+        "prompt_elapsed_ms": 1152.51,
+        "output_tokens": 71,
+        "decode_elapsed_ms": 6669.62,
+        "generation_tokens_per_second": 10.5
+      }
+    },
+    {
+      "id": "E062",
+      "reference_code": "09",
+      "prediction": {
+        "code": "09",
+        "evidence": "It sat in their drawer for two weeks before I chased it.",
+        "rationale": "The response indicates a delay in case updates, which falls under the category of case updates and follow-up."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"09\",\n  \"evidence\": \"It sat in their drawer for two weeks before I chased it.\",\n  \"rationale\": \"The response indicates a delay in case updates, which falls under the category of case updates and follow-up.\"\n}",
+      "raw_code": "09",
+      "first_content_ms": 1334.63,
+      "elapsed_ms": 7069.04,
+      "server": {
+        "prompt_tokens_processed": 30,
+        "prompt_elapsed_ms": 1308.66,
+        "output_tokens": 57,
+        "decode_elapsed_ms": 5733.38,
+        "generation_tokens_per_second": 9.77
+      }
+    },
+    {
+      "id": "E063",
+      "reference_code": "07",
+      "prediction": {
+        "code": "07",
+        "evidence": "A shelf near the ticket dispenser would do.",
+        "rationale": "The response suggests a need for additional facilities and comfort, specifically a place to set a bag."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"07\",\n  \"evidence\": \"A shelf near the ticket dispenser would do.\",\n  \"rationale\": \"The response suggests a need for additional facilities and comfort, specifically a place to set a bag.\"\n}",
+      "raw_code": "07",
+      "first_content_ms": 996.27,
+      "elapsed_ms": 5195.65,
+      "server": {
+        "prompt_tokens_processed": 27,
+        "prompt_elapsed_ms": 978.33,
+        "output_tokens": 51,
+        "decode_elapsed_ms": 4198.85,
+        "generation_tokens_per_second": 11.91
+      }
+    },
+    {
+      "id": "E064",
+      "reference_code": "06",
+      "prediction": {
+        "code": "06",
+        "evidence": "A spoken cue would let me know when my turn comes.",
+        "rationale": "The response highlights the need for auditory feedback, which relates to the comfort and amenities in the physical space."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"06\",\n  \"evidence\": \"A spoken cue would let me know when my turn comes.\",\n  \"rationale\": \"The response highlights the need for auditory feedback, which relates to the comfort and amenities in the physical space.\"\n}",
+      "raw_code": "06",
+      "first_content_ms": 1160.44,
+      "elapsed_ms": 8011.8,
+      "server": {
+        "prompt_tokens_processed": 34,
+        "prompt_elapsed_ms": 1142.85,
+        "output_tokens": 56,
+        "decode_elapsed_ms": 6849.39,
+        "generation_tokens_per_second": 8.03
+      }
+    },
+    {
+      "id": "E065",
+      "reference_code": "09",
+      "prediction": {
+        "code": "09",
+        "evidence": "The status still doesn't say whether anyone added it to my file.",
+        "rationale": "The response requests an update on a specific submitted case, which aligns with the category definition for case updates and follow-up."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"09\",\n  \"evidence\": \"The status still doesn't say whether anyone added it to my file.\",\n  \"rationale\": \"The response requests an update on a specific submitted case, which aligns with the category definition for case updates and follow-up.\"\n}",
+      "raw_code": "09",
+      "first_content_ms": 1198.76,
+      "elapsed_ms": 10905.42,
+      "server": {
+        "prompt_tokens_processed": 32,
+        "prompt_elapsed_ms": 1175.7,
+        "output_tokens": 62,
+        "decode_elapsed_ms": 9705.02,
+        "generation_tokens_per_second": 6.29
+      }
+    },
+    {
+      "id": "E066",
+      "reference_code": "03",
+      "prediction": {
+        "code": "03",
+        "evidence": "Add the step that says where to get it signed.",
+        "rationale": "The response highlights a gap in the clarity and completeness of the instructions provided by the service centre."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"03\",\n  \"evidence\": \"Add the step that says where to get it signed.\",\n  \"rationale\": \"The response highlights a gap in the clarity and completeness of the instructions provided by the service centre.\"\n}",
+      "raw_code": "03",
+      "first_content_ms": 1221.3,
+      "elapsed_ms": 9029.03,
+      "server": {
+        "prompt_tokens_processed": 30,
+        "prompt_elapsed_ms": 1197.8,
+        "output_tokens": 53,
+        "decode_elapsed_ms": 7809.34,
+        "generation_tokens_per_second": 6.66
+      }
+    },
+    {
+      "id": "E067",
+      "reference_code": "03",
+      "prediction": {
+        "code": "03",
+        "evidence": "Explain the difference between expedited and urgent service in plain words.",
+        "rationale": "The respondent requested clearer information about the distinction between service levels, which falls under the category of information and instructions."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"03\",\n  \"evidence\": \"Explain the difference between expedited and urgent service in plain words.\",\n  \"rationale\": \"The respondent requested clearer information about the distinction between service levels, which falls under the category of information and instructions.\"\n}",
+      "raw_code": "03",
+      "first_content_ms": 1278.75,
+      "elapsed_ms": 6446.33,
+      "server": {
+        "prompt_tokens_processed": 34,
+        "prompt_elapsed_ms": 1254.25,
+        "output_tokens": 59,
+        "decode_elapsed_ms": 5164.11,
+        "generation_tokens_per_second": 11.23
+      }
+    },
+    {
+      "id": "E068",
+      "reference_code": "07",
+      "prediction": {
+        "code": "07",
+        "evidence": "a leak drips onto the back row whenever it rains. Please fix the ceiling.",
+        "rationale": "The response highlights a physical issue with the building's facilities, specifically the leaking ceiling, which affects the comfort and amenities of the service centre."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"07\",\n  \"evidence\": \"a leak drips onto the back row whenever it rains. Please fix the ceiling.\",\n  \"rationale\": \"The response highlights a physical issue with the building's facilities, specifically the leaking ceiling, which affects the comfort and amenities of the service centre.\"\n}",
+      "raw_code": "07",
+      "first_content_ms": 1587.07,
+      "elapsed_ms": 7991.85,
+      "server": {
+        "prompt_tokens_processed": 30,
+        "prompt_elapsed_ms": 1548.66,
+        "output_tokens": 68,
+        "decode_elapsed_ms": 6403.78,
+        "generation_tokens_per_second": 10.46
+      }
+    },
+    {
+      "id": "E069",
+      "reference_code": "10",
+      "prediction": {
+        "code": "10",
+        "evidence": "The bakery opposite has nice pastries.",
+        "rationale": "The response does not address any of the provided categories and is unrelated to the public service centre."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"10\",\n  \"evidence\": \"The bakery opposite has nice pastries.\",\n  \"rationale\": \"The response does not address any of the provided categories and is unrelated to the public service centre.\"\n}",
+      "raw_code": "10",
+      "first_content_ms": 550.66,
+      "elapsed_ms": 4369.29,
+      "server": {
+        "prompt_tokens_processed": 13,
+        "prompt_elapsed_ms": 527.45,
+        "output_tokens": 50,
+        "decode_elapsed_ms": 3817.79,
+        "generation_tokens_per_second": 12.83
+      }
+    },
+    {
+      "id": "E070",
+      "reference_code": "05",
+      "prediction": {
+        "code": "05",
+        "evidence": "Please extend at least one of the summer days into the evening.",
+        "rationale": "The response requests an extension of opening hours during summer, which falls under the category of days or hours the centre is open."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"05\",\n  \"evidence\": \"Please extend at least one of the summer days into the evening.\",\n  \"rationale\": \"The response requests an extension of opening hours during summer, which falls under the category of days or hours the centre is open.\"\n}",
+      "raw_code": "05",
+      "first_content_ms": 1341.87,
+      "elapsed_ms": 7349.57,
+      "server": {
+        "prompt_tokens_processed": 37,
+        "prompt_elapsed_ms": 1322.76,
+        "output_tokens": 61,
+        "decode_elapsed_ms": 6006.41,
+        "generation_tokens_per_second": 9.99
+      }
+    },
+    {
+      "id": "E071",
+      "reference_code": "07",
+      "prediction": {
+        "code": "07",
+        "evidence": "The air felt stale before the room even filled up.",
+        "rationale": "The response indicates an issue with the comfort and amenities in the waiting area, specifically the air quality."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"07\",\n  \"evidence\": \"The air felt stale before the room even filled up.\",\n  \"rationale\": \"The response indicates an issue with the comfort and amenities in the waiting area, specifically the air quality.\"\n}",
+      "raw_code": "07",
+      "first_content_ms": 1342.9,
+      "elapsed_ms": 6213.58,
+      "server": {
+        "prompt_tokens_processed": 26,
+        "prompt_elapsed_ms": 1322.02,
+        "output_tokens": 54,
+        "decode_elapsed_ms": 4869.0,
+        "generation_tokens_per_second": 10.89
+      }
+    },
+    {
+      "id": "E072",
+      "reference_code": "04",
+      "prediction": {
+        "code": "04",
+        "evidence": "its calendar can't be opened with a keyboard",
+        "rationale": "The issue with the calendar not being accessible via keyboard relates to the website and online process."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"04\",\n  \"evidence\": \"its calendar can't be opened with a keyboard\",\n  \"rationale\": \"The issue with the calendar not being accessible via keyboard relates to the website and online process.\"\n}",
+      "raw_code": "04",
+      "first_content_ms": 1224.54,
+      "elapsed_ms": 5727.48,
+      "server": {
+        "prompt_tokens_processed": 31,
+        "prompt_elapsed_ms": 1203.61,
+        "output_tokens": 51,
+        "decode_elapsed_ms": 4501.59,
+        "generation_tokens_per_second": 11.11
+      }
+    },
+    {
+      "id": "E073",
+      "reference_code": "06",
+      "prediction": {
+        "code": "06",
+        "evidence": "The accessible toilet was used as a supply closet and there wasn't space to turn a wheelchair inside.",
+        "rationale": "The response highlights a specific access need related to the physical space and usability of the toilet, which falls under the category of physical accessibility."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"06\",\n  \"evidence\": \"The accessible toilet was used as a supply closet and there wasn't space to turn a wheelchair inside.\",\n  \"rationale\": \"The response highlights a specific access need related to the physical space and usability of the toilet, which falls under the category of physical accessibility.\"\n}",
+      "raw_code": "06",
+      "first_content_ms": 916.86,
+      "elapsed_ms": 8144.48,
+      "server": {
+        "prompt_tokens_processed": 25,
+        "prompt_elapsed_ms": 896.94,
+        "output_tokens": 70,
+        "decode_elapsed_ms": 7226.49,
+        "generation_tokens_per_second": 9.55
+      }
+    },
+    {
+      "id": "E074",
+      "reference_code": "02",
+      "prediction": {
+        "code": "02",
+        "evidence": "There was no reason for the supervisor to scold her in front of me and send me away mid-sentence.",
+        "rationale": "The response indicates an issue with the staff's interaction, specifically the supervisor's behavior and treatment of the trainee and the observer."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"02\",\n  \"evidence\": \"There was no reason for the supervisor to scold her in front of me and send me away mid-sentence.\",\n  \"rationale\": \"The response indicates an issue with the staff's interaction, specifically the supervisor's behavior and treatment of the trainee and the observer.\"\n}",
+      "raw_code": "02",
+      "first_content_ms": 1516.03,
+      "elapsed_ms": 16752.3,
+      "server": {
+        "prompt_tokens_processed": 38,
+        "prompt_elapsed_ms": 1493.93,
+        "output_tokens": 72,
+        "decode_elapsed_ms": 15228.89,
+        "generation_tokens_per_second": 4.66
+      }
+    },
+    {
+      "id": "E075",
+      "reference_code": "06",
+      "prediction": {
+        "code": "06",
+        "evidence": "Keep an accessible route from the drop-off point in winter.",
+        "rationale": "The response highlights the need for a clear path for people with mobility issues, which falls under physical accessibility."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"06\",\n  \"evidence\": \"Keep an accessible route from the drop-off point in winter.\",\n  \"rationale\": \"The response highlights the need for a clear path for people with mobility issues, which falls under physical accessibility.\"\n}",
+      "raw_code": "06",
+      "first_content_ms": 2781.42,
+      "elapsed_ms": 11510.36,
+      "server": {
+        "prompt_tokens_processed": 31,
+        "prompt_elapsed_ms": 2530.09,
+        "output_tokens": 56,
+        "decode_elapsed_ms": 8728.35,
+        "generation_tokens_per_second": 6.3
+      }
+    },
+    {
+      "id": "E076",
+      "reference_code": "01",
+      "prediction": {
+        "code": "01",
+        "evidence": "I spent an hour in the renewal line and was told to start at the records window.",
+        "rationale": "The respondent experienced confusion and wasted time due to unclear instructions, which falls under the category of information and instructions."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"01\",\n  \"evidence\": \"I spent an hour in the renewal line and was told to start at the records window.\",\n  \"rationale\": \"The respondent experienced confusion and wasted time due to unclear instructions, which falls under the category of information and instructions.\"\n}",
+      "raw_code": "01",
+      "first_content_ms": 1251.82,
+      "elapsed_ms": 6010.48,
+      "server": {
+        "prompt_tokens_processed": 37,
+        "prompt_elapsed_ms": 1229.41,
+        "output_tokens": 63,
+        "decode_elapsed_ms": 4757.37,
+        "generation_tokens_per_second": 13.03
+      }
+    },
+    {
+      "id": "E077",
+      "reference_code": "10",
+      "prediction": {
+        "code": "10",
+        "evidence": "It seemed busy when I walked past, but I wasn't going in.",
+        "rationale": "The response does not provide a clear actionable theme for improvement and merely mentions the perceived busyness of the centre."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"10\",\n  \"evidence\": \"It seemed busy when I walked past, but I wasn't going in.\",\n  \"rationale\": \"The response does not provide a clear actionable theme for improvement and merely mentions the perceived busyness of the centre.\"\n}",
+      "raw_code": "10",
+      "first_content_ms": 864.19,
+      "elapsed_ms": 8174.17,
+      "server": {
+        "prompt_tokens_processed": 21,
+        "prompt_elapsed_ms": 843.05,
+        "output_tokens": 61,
+        "decode_elapsed_ms": 7308.17,
+        "generation_tokens_per_second": 8.21
+      }
+    },
+    {
+      "id": "E078",
+      "reference_code": "05",
+      "prediction": {
+        "code": "05",
+        "evidence": "They locked the front door twenty minutes early while I was walking up.",
+        "rationale": "The response highlights an issue with the opening hours, as the user was unable to access the service due to the door being locked early."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"05\",\n  \"evidence\": \"They locked the front door twenty minutes early while I was walking up.\",\n  \"rationale\": \"The response highlights an issue with the opening hours, as the user was unable to access the service due to the door being locked early.\"\n}",
+      "raw_code": "05",
+      "first_content_ms": 1199.26,
+      "elapsed_ms": 7116.82,
+      "server": {
+        "prompt_tokens_processed": 33,
+        "prompt_elapsed_ms": 1172.58,
+        "output_tokens": 64,
+        "decode_elapsed_ms": 5912.56,
+        "generation_tokens_per_second": 10.66
+      }
+    },
+    {
+      "id": "E079",
+      "reference_code": "08",
+      "prediction": {
+        "code": "08",
+        "evidence": "Please show the total charge before I choose a service. The handling fee only appeared once I'd agreed to pay.",
+        "rationale": "The response highlights a transparency issue with fees, which falls under the category of fees and payment."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"08\",\n  \"evidence\": \"Please show the total charge before I choose a service. The handling fee only appeared once I'd agreed to pay.\",\n  \"rationale\": \"The response highlights a transparency issue with fees, which falls under the category of fees and payment.\"\n}",
+      "raw_code": "08",
+      "first_content_ms": 2353.8,
+      "elapsed_ms": 48318.56,
+      "server": {
+        "prompt_tokens_processed": 28,
+        "prompt_elapsed_ms": 2311.44,
+        "output_tokens": 65,
+        "decode_elapsed_ms": 45958.25,
+        "generation_tokens_per_second": 1.39
+      }
+    },
+    {
+      "id": "E080",
+      "reference_code": "02",
+      "prediction": {
+        "code": "02",
+        "evidence": "What bothered me was having to discuss a family matter while staff laughed about it at the next desk.",
+        "rationale": "The response indicates that the staff's lack of respect and attentiveness during a sensitive conversation is the main issue."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"02\",\n  \"evidence\": \"What bothered me was having to discuss a family matter while staff laughed about it at the next desk.\",\n  \"rationale\": \"The response indicates that the staff's lack of respect and attentiveness during a sensitive conversation is the main issue.\"\n}",
+      "raw_code": "02",
+      "first_content_ms": 1315.23,
+      "elapsed_ms": 6828.07,
+      "server": {
+        "prompt_tokens_processed": 33,
+        "prompt_elapsed_ms": 1240.96,
+        "output_tokens": 65,
+        "decode_elapsed_ms": 5510.83,
+        "generation_tokens_per_second": 11.61
+      }
+    },
+    {
+      "id": "E081",
+      "reference_code": "03",
+      "prediction": {
+        "code": "03",
+        "evidence": "Which number on my old card goes into the reference box?",
+        "rationale": "The response highlights an issue with the clarity and accuracy of the instructions provided for filling out the form."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"03\",\n  \"evidence\": \"Which number on my old card goes into the reference box?\",\n  \"rationale\": \"The response highlights an issue with the clarity and accuracy of the instructions provided for filling out the form.\"\n}",
+      "raw_code": "03",
+      "first_content_ms": 1456.19,
+      "elapsed_ms": 6344.97,
+      "server": {
+        "prompt_tokens_processed": 35,
+        "prompt_elapsed_ms": 1431.96,
+        "output_tokens": 55,
+        "decode_elapsed_ms": 4887.38,
+        "generation_tokens_per_second": 11.05
+      }
+    },
+    {
+      "id": "E082",
+      "reference_code": "09",
+      "prediction": {
+        "code": "09",
+        "evidence": "Send the decision by email as well as post.",
+        "rationale": "The respondent requests updates and follow-up on a specific submitted case, which aligns with the category definition."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"09\",\n  \"evidence\": \"Send the decision by email as well as post.\",\n  \"rationale\": \"The respondent requests updates and follow-up on a specific submitted case, which aligns with the category definition.\"\n}",
+      "raw_code": "09",
+      "first_content_ms": 1229.7,
+      "elapsed_ms": 5573.74,
+      "server": {
+        "prompt_tokens_processed": 30,
+        "prompt_elapsed_ms": 1203.93,
+        "output_tokens": 54,
+        "decode_elapsed_ms": 4342.41,
+        "generation_tokens_per_second": 12.21
+      }
+    },
+    {
+      "id": "E083",
+      "reference_code": "07",
+      "prediction": {
+        "code": "07",
+        "evidence": "there was no pen or spare paper anywhere in the lobby.",
+        "rationale": "The lack of pens and paper in the lobby indicates a need for better facilities and comfort in the physical space."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"07\",\n  \"evidence\": \"there was no pen or spare paper anywhere in the lobby.\",\n  \"rationale\": \"The lack of pens and paper in the lobby indicates a need for better facilities and comfort in the physical space.\"\n}",
+      "raw_code": "07",
+      "first_content_ms": 1133.57,
+      "elapsed_ms": 5769.36,
+      "server": {
+        "prompt_tokens_processed": 28,
+        "prompt_elapsed_ms": 1109.47,
+        "output_tokens": 57,
+        "decode_elapsed_ms": 4635.5,
+        "generation_tokens_per_second": 12.08
+      }
+    },
+    {
+      "id": "E084",
+      "reference_code": "07",
+      "prediction": {
+        "code": "06",
+        "evidence": "The changing table in the public restroom has a broken latch.",
+        "rationale": "The broken latch on the changing table relates to the physical accessibility and comfort of the facilities."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"06\",\n  \"evidence\": \"The changing table in the public restroom has a broken latch.\",\n  \"rationale\": \"The broken latch on the changing table relates to the physical accessibility and comfort of the facilities.\"\n}",
+      "raw_code": "06",
+      "first_content_ms": 837.06,
+      "elapsed_ms": 7794.84,
+      "server": {
+        "prompt_tokens_processed": 22,
+        "prompt_elapsed_ms": 816.6,
+        "output_tokens": 53,
+        "decode_elapsed_ms": 6954.15,
+        "generation_tokens_per_second": 7.48
+      }
+    },
+    {
+      "id": "E085",
+      "reference_code": "10",
+      "prediction": {
+        "code": "10",
+        "evidence": "Too early to say. I dropped a form off and haven't used any other service.",
+        "rationale": "The respondent has not used any other service, making it too early to provide actionable feedback."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"10\",\n  \"evidence\": \"Too early to say. I dropped a form off and haven't used any other service.\",\n  \"rationale\": \"The respondent has not used any other service, making it too early to provide actionable feedback.\"\n}",
+      "raw_code": "10",
+      "first_content_ms": 970.25,
+      "elapsed_ms": 5743.28,
+      "server": {
+        "prompt_tokens_processed": 24,
+        "prompt_elapsed_ms": 945.36,
+        "output_tokens": 59,
+        "decode_elapsed_ms": 4772.08,
+        "generation_tokens_per_second": 12.15
+      }
+    },
+    {
+      "id": "E086",
+      "reference_code": "08",
+      "prediction": {
+        "code": "08",
+        "evidence": "Accept a bank transfer for large fees. The desk doesn't take cheques and some people can't raise their card limit on the spot.",
+        "rationale": "The response highlights a payment method issue, specifically the lack of acceptance for bank transfers and the difficulty in raising card limits, which relates to fees and payment methods."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"08\",\n  \"evidence\": \"Accept a bank transfer for large fees. The desk doesn't take cheques and some people can't raise their card limit on the spot.\",\n  \"rationale\": \"The response highlights a payment method issue, specifically the lack of acceptance for bank transfers and the difficulty in raising card limits, which relates to fees and payment methods.\"\n}",
+      "raw_code": "08",
+      "first_content_ms": 1187.78,
+      "elapsed_ms": 8805.32,
+      "server": {
+        "prompt_tokens_processed": 34,
+        "prompt_elapsed_ms": 1166.15,
+        "output_tokens": 83,
+        "decode_elapsed_ms": 7615.65,
+        "generation_tokens_per_second": 10.77
+      }
+    },
+    {
+      "id": "E087",
+      "reference_code": "08",
+      "prediction": {
+        "code": "08",
+        "evidence": "payment kept being declined because the centre accepts only cards issued here",
+        "rationale": "The response highlights a payment issue related to the acceptance of specific card types, which falls under the 'Fees and payment' category."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"08\",\n  \"evidence\": \"payment kept being declined because the centre accepts only cards issued here\",\n  \"rationale\": \"The response highlights a payment issue related to the acceptance of specific card types, which falls under the 'Fees and payment' category.\"\n}",
+      "raw_code": "08",
+      "first_content_ms": 1348.8,
+      "elapsed_ms": 6313.38,
+      "server": {
+        "prompt_tokens_processed": 34,
+        "prompt_elapsed_ms": 1311.23,
+        "output_tokens": 63,
+        "decode_elapsed_ms": 4963.51,
+        "generation_tokens_per_second": 12.49
+      }
+    },
+    {
+      "id": "E088",
+      "reference_code": "02",
+      "prediction": {
+        "code": "02",
+        "evidence": "The clerk kept calling me sweetheart after I asked her to use my name.",
+        "rationale": "The response indicates an issue with the staff's interaction, specifically the use of inappropriate language."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"02\",\n  \"evidence\": \"The clerk kept calling me sweetheart after I asked her to use my name.\",\n  \"rationale\": \"The response indicates an issue with the staff's interaction, specifically the use of inappropriate language.\"\n}",
+      "raw_code": "02",
+      "first_content_ms": 1065.84,
+      "elapsed_ms": 10644.81,
+      "server": {
+        "prompt_tokens_processed": 28,
+        "prompt_elapsed_ms": 1046.9,
+        "output_tokens": 56,
+        "decode_elapsed_ms": 9571.35,
+        "generation_tokens_per_second": 5.75
+      }
+    },
+    {
+      "id": "E089",
+      "reference_code": "03",
+      "prediction": {
+        "code": "03",
+        "evidence": "The door sign says certified copies and the leaflet says ordinary copies. Please make them agree.",
+        "rationale": "The response highlights a discrepancy in the information provided, which falls under the category of clarity and consistency of instructions."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"03\",\n  \"evidence\": \"The door sign says certified copies and the leaflet says ordinary copies. Please make them agree.\",\n  \"rationale\": \"The response highlights a discrepancy in the information provided, which falls under the category of clarity and consistency of instructions.\"\n}",
+      "raw_code": "03",
+      "first_content_ms": 1103.48,
+      "elapsed_ms": 8479.45,
+      "server": {
+        "prompt_tokens_processed": 24,
+        "prompt_elapsed_ms": 1074.67,
+        "output_tokens": 64,
+        "decode_elapsed_ms": 7374.13,
+        "generation_tokens_per_second": 8.54
+      }
+    },
+    {
+      "id": "E090",
+      "reference_code": "05",
+      "prediction": {
+        "code": "05",
+        "evidence": "Move its autumn opening earlier",
+        "rationale": "The response suggests changing the opening hours to better accommodate families, which aligns with the category description for adjusting the days or hours the centre is open."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"05\",\n  \"evidence\": \"Move its autumn opening earlier\",\n  \"rationale\": \"The response suggests changing the opening hours to better accommodate families, which aligns with the category description for adjusting the days or hours the centre is open.\"\n}",
+      "raw_code": "05",
+      "first_content_ms": 1415.35,
+      "elapsed_ms": 7833.31,
+      "server": {
+        "prompt_tokens_processed": 28,
+        "prompt_elapsed_ms": 1396.75,
+        "output_tokens": 59,
+        "decode_elapsed_ms": 6417.29,
+        "generation_tokens_per_second": 9.04
+      }
+    },
+    {
+      "id": "E091",
+      "reference_code": "03",
+      "prediction": {
+        "code": "04",
+        "evidence": "A sample letter with the required details would make that instruction usable.",
+        "rationale": "The response requests a specific example to clarify the instructions for uploading a supporting letter."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"04\",\n  \"evidence\": \"A sample letter with the required details would make that instruction usable.\",\n  \"rationale\": \"The response requests a specific example to clarify the instructions for uploading a supporting letter.\"\n}",
+      "raw_code": "04",
+      "first_content_ms": 1060.22,
+      "elapsed_ms": 4999.89,
+      "server": {
+        "prompt_tokens_processed": 27,
+        "prompt_elapsed_ms": 1037.39,
+        "output_tokens": 52,
+        "decode_elapsed_ms": 3938.63,
+        "generation_tokens_per_second": 12.95
+      }
+    },
+    {
+      "id": "E092",
+      "reference_code": "10",
+      "prediction": {
+        "code": "10",
+        "evidence": "Looking at the list of options, none of them applies to my visit.",
+        "rationale": "The respondent explicitly states that none of the provided codes apply to their experience."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"10\",\n  \"evidence\": \"Looking at the list of options, none of them applies to my visit.\",\n  \"rationale\": \"The respondent explicitly states that none of the provided codes apply to their experience.\"\n}",
+      "raw_code": "10",
+      "first_content_ms": 766.71,
+      "elapsed_ms": 7894.62,
+      "server": {
+        "prompt_tokens_processed": 21,
+        "prompt_elapsed_ms": 750.56,
+        "output_tokens": 53,
+        "decode_elapsed_ms": 7125.2,
+        "generation_tokens_per_second": 7.3
+      }
+    },
+    {
+      "id": "E093",
+      "reference_code": "09",
+      "prediction": {
+        "code": "09",
+        "evidence": "Put outstanding actions in the acknowledgement for each application.",
+        "rationale": "The response requests updates on case status, which aligns with the category for case updates and follow-up."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"09\",\n  \"evidence\": \"Put outstanding actions in the acknowledgement for each application.\",\n  \"rationale\": \"The response requests updates on case status, which aligns with the category for case updates and follow-up.\"\n}",
+      "raw_code": "09",
+      "first_content_ms": 1397.03,
+      "elapsed_ms": 6558.07,
+      "server": {
+        "prompt_tokens_processed": 30,
+        "prompt_elapsed_ms": 1367.07,
+        "output_tokens": 54,
+        "decode_elapsed_ms": 5159.28,
+        "generation_tokens_per_second": 10.27
+      }
+    },
+    {
+      "id": "E094",
+      "reference_code": "03",
+      "prediction": {
+        "code": "03",
+        "evidence": "Take outdated versions off the rack and date the new ones.",
+        "rationale": "The response highlights the need for clearer and more up-to-date instructions, which falls under the category of information and instructions."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"03\",\n  \"evidence\": \"Take outdated versions off the rack and date the new ones.\",\n  \"rationale\": \"The response highlights the need for clearer and more up-to-date instructions, which falls under the category of information and instructions.\"\n}",
+      "raw_code": "03",
+      "first_content_ms": 2186.12,
+      "elapsed_ms": 13057.28,
+      "server": {
+        "prompt_tokens_processed": 30,
+        "prompt_elapsed_ms": 2159.79,
+        "output_tokens": 59,
+        "decode_elapsed_ms": 10870.93,
+        "generation_tokens_per_second": 5.34
+      }
+    },
+    {
+      "id": "E095",
+      "reference_code": "02",
+      "prediction": {
+        "code": "02",
+        "evidence": "The agent cut me off and repeated the same answer before hearing what I'd come for.",
+        "rationale": "The response indicates that the staff interaction was not attentive, as the agent did not allow the speaker to fully explain their issue."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"02\",\n  \"evidence\": \"The agent cut me off and repeated the same answer before hearing what I'd come for.\",\n  \"rationale\": \"The response indicates that the staff interaction was not attentive, as the agent did not allow the speaker to fully explain their issue.\"\n}",
+      "raw_code": "02",
+      "first_content_ms": 1315.74,
+      "elapsed_ms": 7739.83,
+      "server": {
+        "prompt_tokens_processed": 32,
+        "prompt_elapsed_ms": 1286.23,
+        "output_tokens": 66,
+        "decode_elapsed_ms": 6423.49,
+        "generation_tokens_per_second": 10.12
+      }
+    },
+    {
+      "id": "E096",
+      "reference_code": "02",
+      "prediction": {
+        "code": "02",
+        "evidence": "When people struggle with the language, staff should give them a moment to find the words instead of telling them to hurry up.",
+        "rationale": "The response highlights the need for staff to be more patient and understanding when dealing with language barriers, which falls under the category of staff interaction."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"02\",\n  \"evidence\": \"When people struggle with the language, staff should give them a moment to find the words instead of telling them to hurry up.\",\n  \"rationale\": \"The response highlights the need for staff to be more patient and understanding when dealing with language barriers, which falls under the category of staff interaction.\"\n}",
+      "raw_code": "02",
+      "first_content_ms": 1151.13,
+      "elapsed_ms": 6605.28,
+      "server": {
+        "prompt_tokens_processed": 31,
+        "prompt_elapsed_ms": 1127.5,
+        "output_tokens": 76,
+        "decode_elapsed_ms": 5453.02,
+        "generation_tokens_per_second": 13.75
+      }
+    },
+    {
+      "id": "E097",
+      "reference_code": "07",
+      "prediction": {
+        "code": "07",
+        "evidence": "There's nothing to put a wet umbrella in, so the floor by the ticket machine becomes a puddle.",
+        "rationale": "The response highlights a need for waiting-area amenities, specifically a place to store wet umbrellas, which falls under general comfort and facilities."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"07\",\n  \"evidence\": \"There's nothing to put a wet umbrella in, so the floor by the ticket machine becomes a puddle.\",\n  \"rationale\": \"The response highlights a need for waiting-area amenities, specifically a place to store wet umbrellas, which falls under general comfort and facilities.\"\n}",
+      "raw_code": "07",
+      "first_content_ms": 1006.27,
+      "elapsed_ms": 8156.52,
+      "server": {
+        "prompt_tokens_processed": 28,
+        "prompt_elapsed_ms": 984.92,
+        "output_tokens": 72,
+        "decode_elapsed_ms": 7149.55,
+        "generation_tokens_per_second": 9.93
+      }
+    },
+    {
+      "id": "E098",
+      "reference_code": "10",
+      "prediction": {
+        "code": "06",
+        "evidence": "I came on a rainy day.",
+        "rationale": "The respondent mentions the weather, which could imply issues with physical accessibility or comfort on rainy days."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"06\",\n  \"evidence\": \"I came on a rainy day.\",\n  \"rationale\": \"The respondent mentions the weather, which could imply issues with physical accessibility or comfort on rainy days.\"\n}",
+      "raw_code": "06",
+      "first_content_ms": 842.47,
+      "elapsed_ms": 4390.23,
+      "server": {
+        "prompt_tokens_processed": 21,
+        "prompt_elapsed_ms": 824.04,
+        "output_tokens": 49,
+        "decode_elapsed_ms": 3546.92,
+        "generation_tokens_per_second": 13.53
+      }
+    },
+    {
+      "id": "E099",
+      "reference_code": "01",
+      "prediction": {
+        "code": "02",
+        "evidence": "Could the spare windows take the next person from either line?",
+        "rationale": "The response highlights the need for better staff interaction and efficiency, specifically mentioning the lack of utilization of available resources to serve the waiting customers."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"02\",\n  \"evidence\": \"Could the spare windows take the next person from either line?\",\n  \"rationale\": \"The response highlights the need for better staff interaction and efficiency, specifically mentioning the lack of utilization of available resources to serve the waiting customers.\"\n}",
+      "raw_code": "02",
+      "first_content_ms": 1233.06,
+      "elapsed_ms": 5707.91,
+      "server": {
+        "prompt_tokens_processed": 36,
+        "prompt_elapsed_ms": 1215.17,
+        "output_tokens": 62,
+        "decode_elapsed_ms": 4473.63,
+        "generation_tokens_per_second": 13.64
+      }
+    },
+    {
+      "id": "E100",
+      "reference_code": "06",
+      "prediction": {
+        "code": "06",
+        "evidence": "A tactile strip from the front door to reception would let me find the counter without asking someone to guide me.",
+        "rationale": "The request for a tactile strip addresses the physical accessibility of navigating the building."
+      },
+      "status": "valid",
+      "raw": "{\n  \"code\": \"06\",\n  \"evidence\": \"A tactile strip from the front door to reception would let me find the counter without asking someone to guide me.\",\n  \"rationale\": \"The request for a tactile strip addresses the physical accessibility of navigating the building.\"\n}",
+      "raw_code": "06",
+      "first_content_ms": 1408.44,
+      "elapsed_ms": 6479.99,
+      "server": {
+        "prompt_tokens_processed": 28,
+        "prompt_elapsed_ms": 1380.56,
+        "output_tokens": 60,
+        "decode_elapsed_ms": 5069.68,
+        "generation_tokens_per_second": 11.64
+      }
+    }
+  ],
+  "model_source": "Ollama qwen2.5:7b-instruct Q4_K_M GGUF blob",
+  "gguf_bytes": 4683073952,
+  "llama_image": "ghcr.io/ggml-org/llama.cpp@sha256:5b43086e3ba7ea5794d72904654f6cd41224a9b1c6ac0398f4940ee380d30f23",
+  "docker_memory_bytes": 8290201600,
+  "ram_sample_count": 366,
+  "memory_highest_sample_gib": 5.088000000454485,
+  "generation_tokens_per_second_median": 9.93
+}

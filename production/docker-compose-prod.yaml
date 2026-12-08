@@ -1,0 +1,54 @@
+name: survey-coding-studio-prod
+services:
+  app:
+    image: survey-coding-studio-prod:local
+    pull_policy: never
+    user: "1000:1000"
+    read_only: true
+    tmpfs: ["/tmp:rw,nosuid,nodev,mode=1777", "/home/appuser:rw,nosuid,nodev,uid=1000,gid=1000,mode=0700"]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    networks: [frontend-net, model-net]
+    environment:
+      LLAMA_BASE_URL: http://llama:8080/v1
+      LLAMA_MODEL: survey-coder
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8501/_stcore/health', timeout=2)"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+  llama:
+    image: ${LLAMA_IMAGE:-ghcr.io/ggml-org/llama.cpp@sha256:5b43086e3ba7ea5794d72904654f6cd41224a9b1c6ac0398f4940ee380d30f23}
+    pull_policy: never
+    user: "1000:1000"
+    read_only: true
+    tmpfs: ["/tmp"]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    networks: [model-net]
+    volumes:
+      - hf-cache:/models:ro
+    command: ["--model", "/models/${GGUF_FILE:-Qwen2.5-7B-Instruct-Q4_K_M.gguf}", "--alias", "survey-coder", "--reasoning", "off", "--host", "0.0.0.0", "--port", "8080", "--ctx-size", "4096", "--parallel", "1", "--threads", "4", "--threads-batch", "4"]
+  proxy:
+    image: ${NGINX_IMAGE:-survey-coding-studio-proxy:local}
+    pull_policy: never
+    user: "101:101"
+    read_only: true
+    tmpfs: ["/tmp"]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    depends_on:
+      app:
+        condition: service_healthy
+    networks: [frontend-net, proxy-net]
+    ports: ["127.0.0.1:8501:8080"]
+networks:
+  frontend-net:
+    internal: true
+  model-net:
+    internal: true
+  proxy-net: {}
+volumes:
+  hf-cache:
+    external: true
+    name: survey-coding-studio-models

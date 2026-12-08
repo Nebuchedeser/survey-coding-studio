@@ -1,0 +1,12 @@
+**
+!app.py
+!survey_studio.py
+!data/
+!data/*.csv
+!data/*.json
+data/evaluation/
+data/README.md
+!production/
+!production/launcher.py
+!development/
+!development/requirements.txt
